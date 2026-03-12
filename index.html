@@ -10,6 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://m1zz.github.io/portfolio-github-pages/">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
 <style>
   :root {
     --bg-primary: #fafaf8;
@@ -285,10 +286,10 @@
     <a href="#" class="nav-logo">Leeo</a>
     <div style="display:flex;align-items:center;gap:1.5rem;">
       <div class="nav-links">
-        <a href="#projects">Projects</a>
-        <a href="#teaching">Teaching</a>
-        <a href="#talks">Talks</a>
-        <a href="#writing">Writing</a>
+        <a href="./projects.html">Projects</a>
+        <a href="./teaching.html">Teaching</a>
+        <a href="./talks.html">Talks</a>
+        <a href="./writing.html">Writing</a>
         <a href="#contact">Contact</a>
       </div>
       <button class="lang-toggle" id="langToggle" aria-label="언어 전환 / Switch language">KO</button>
@@ -325,431 +326,49 @@
   </div>
 </section>
 
-<!-- ===== PROJECTS ===== -->
-<section id="projects" class="section animate-on-scroll">
+<!-- ===== EXPLORE ===== -->
+<section class="section animate-on-scroll">
   <div class="container">
-    <p class="section-label">Projects</p>
-    <h2 class="section-title" data-i18n="projects.title">만든 것들</h2>
-    <p class="section-desc" data-i18n="projects.desc">iOS 앱부터 웹 가이드, 교육 도구까지. 직접 기획하고 만든 결과물들입니다.</p>
+    <p class="section-label">Explore</p>
+    <h2 class="section-title">둘러보기</h2>
+    <p class="section-desc">각 카드를 눌러 자세히 살펴보세요.</p>
 
-    <h3 class="subsection-title">Web Projects</h3>
-    <div class="card-grid" id="web-projects-grid"></div>
+    <div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+      <a class="card" href="./projects.html" style="text-align:center;padding:2.5rem 1.5rem;">
+        <div style="font-size:2.5rem;margin-bottom:1rem;">🛠</div>
+        <span class="card-badge badge--blue">20+ Apps · 10+ Web</span>
+        <h3 class="card-title" style="font-size:1.3rem;">Projects</h3>
+        <p class="card-desc">iOS/macOS 앱, 웹 프로젝트, 교육 도구</p>
+        <div class="card-hint">만든 것들 →</div>
+      </a>
 
-    <h3 class="subsection-title" style="margin-top:3.5rem;">iOS Apps</h3>
-    <div class="card-grid" id="ios-apps-grid"></div>
+      <a class="card" href="./teaching.html" style="text-align:center;padding:2.5rem 1.5rem;">
+        <div style="font-size:2.5rem;margin-bottom:1rem;">🎓</div>
+        <span class="card-badge badge--green">8K+ Students · 14 Courses</span>
+        <h3 class="card-title" style="font-size:1.3rem;">Teaching</h3>
+        <p class="card-desc">인프런 강의, 챌린지, YouTube 플레이리스트</p>
+        <div class="card-hint">가르치는 것들 →</div>
+      </a>
 
-    <h3 class="subsection-title" style="margin-top:3.5rem;">macOS Apps</h3>
-    <div class="card-grid" id="macos-apps-grid"></div>
-  </div>
-</section>
+      <a class="card" href="./talks.html" style="text-align:center;padding:2.5rem 1.5rem;">
+        <div style="font-size:2.5rem;margin-bottom:1rem;">🎤</div>
+        <span class="card-badge badge--purple">15+ Conferences</span>
+        <h3 class="card-title" style="font-size:1.3rem;">Talks</h3>
+        <p class="card-desc">SyncSwift, adiOS, let us: Go! 등</p>
+        <div class="card-hint">발표한 것들 →</div>
+      </a>
 
-<!-- ===== TEACHING ===== -->
-<section id="teaching" class="section animate-on-scroll">
-  <div class="container">
-    <p class="section-label">Teaching</p>
-    <h2 class="section-title" data-i18n="teaching.title">가르치는 것들</h2>
-    <p class="section-desc" data-i18n="teaching.desc">인프런 수강생 8,000명+, 평점 4.9. 개발 경험을 강의와 멘토링으로 나눕니다.</p>
-
-    <!-- Inflearn -->
-    <h3 class="subsection-title">Inflearn</h3>
-    <div class="card-grid" style="grid-template-columns:1fr;">
-      <a class="course-card" href="https://www.inflearn.com/users/604991/@leeo" target="_blank" style="display:flex;overflow:hidden;">
-        <div class="course-thumb course-thumb--inflearn" style="width:200px;height:auto;min-height:140px;flex-shrink:0;">
-          <span class="course-platform-name">Inflearn</span>
-        </div>
-        <div class="course-body" style="flex:1;">
-          <span class="card-badge badge--green" data-i18n="teaching.inflearn.badge">8,000+ 수강생 · 평점 4.9</span>
-          <h3 class="course-title" data-i18n="teaching.inflearn.title">리이오의 인프런 강의</h3>
-          <p class="course-desc" data-i18n="teaching.inflearn.desc">Swift/SwiftUI 기반 iOS 개발 강의부터 AI 코딩 챌린지까지.</p>
-          <div class="course-hint" data-i18n="teaching.inflearn.hint">→ 전체 강의 목록 보기</div>
-        </div>
-      </a>
-    </div>
-    <!-- Online Courses -->
-    <h3 class="subsection-title" style="margin-top:3.5rem;">온라인 강의</h3>
-    <div class="course-list">
-      <a class="course-list-item" href="https://inf.run/dHvmn" target="_blank">
-        <span class="card-badge badge--green" style="margin:0;">Free</span>
-        <span class="course-list-name">한 조각씩 배우는 SwiftUI - 입문편</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/7A9mp" target="_blank">
-        <span class="card-badge badge--green" style="margin:0;">Free</span>
-        <span class="course-list-name">한 조각씩 배우는 SwiftUI - 레벨 2</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/aPeEk" target="_blank">
-        <span class="card-badge badge--green" style="margin:0;">Free</span>
-        <span class="course-list-name">한 조각씩 배우는 SwiftUI - 레벨 3</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/bS92n" target="_blank">
-        <span class="card-badge badge--green" style="margin:0;">Free</span>
-        <span class="course-list-name">UI와 함께 배우는 Swift - 기초편</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/kufB9" target="_blank">
-        <span class="card-badge badge--green" style="margin:0;">Free</span>
-        <span class="course-list-name">UI와 함께 배우는 Swift - 레벨 2</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/fDjTj" target="_blank">
-        <span class="card-badge badge--green" style="margin:0;">Free</span>
-        <span class="course-list-name">UI와 함께 배우는 Swift - 레벨 3</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/f8pff" target="_blank">
-        <span class="card-badge badge--green" style="margin:0;">Free</span>
-        <span class="course-list-name">계산기앱으로 시작해보는 SwiftUI</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/A4Jgo" target="_blank">
-        <span class="card-badge badge--green" style="margin:0;">Free</span>
-        <span class="course-list-name">간단하게 만들어 보는 iOS 설정앱</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/tk8mp" target="_blank">
-        <span class="card-badge badge--green" style="margin:0;">Free</span>
-        <span class="course-list-name">게임처럼 공부하는 Git 던전</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/86iji" target="_blank">
-        <span class="card-badge badge--green" style="margin:0;">Free</span>
-        <span class="course-list-name">개발자 용어 부스러기 주워먹기</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/rwpQE" target="_blank">
-        <span class="card-badge badge--green" style="margin:0;">Free</span>
-        <span class="course-list-name">개발을 위한 프로그래밍적 사고 기르기</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/Q9utP" target="_blank">
-        <span class="card-badge badge--green" style="margin:0;">Free</span>
-        <span class="course-list-name">앱 시작하기로 첫 앱 만들어 보기</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/kWLdo" target="_blank">
-        <span class="card-badge badge--green" style="margin:0;">Free</span>
-        <span class="course-list-name">AI와 함께하는 코딩 체험</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/ghSQf" target="_blank">
-        <span class="card-badge badge--green" style="margin:0;">Free</span>
-        <span class="course-list-name">일정 관리 앱 만들기</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-    </div>
-
-    <!-- Inflearn Challenges -->
-    <h3 class="subsection-title" style="margin-top:3.5rem;">Inflearn Challenges</h3>
-    <div class="course-list">
-      <a class="course-list-item" href="https://inf.run/PpLd4" target="_blank">
-        <span class="card-badge badge--purple" style="margin:0;">Challenge</span>
-        <span class="course-list-name">AI와 함께하는 코딩 체험 챌린지 - 1기</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/61P39" target="_blank">
-        <span class="card-badge badge--purple" style="margin:0;">Challenge</span>
-        <span class="course-list-name">AI와 함께하는 코딩 체험 챌린지 - 2기</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/aqMVm" target="_blank">
-        <span class="card-badge badge--purple" style="margin:0;">Challenge</span>
-        <span class="course-list-name">일정 관리 앱 만들기 챌린지 - 1기</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/SVU7i" target="_blank">
-        <span class="card-badge badge--purple" style="margin:0;">Challenge</span>
-        <span class="course-list-name">일정 관리 앱 만들기 챌린지 - 2기</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/1cjih" target="_blank">
-        <span class="card-badge badge--purple" style="margin:0;">Challenge</span>
-        <span class="course-list-name">코딩 퍼즐 미션 클리어 챌린지 - 1기</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-      <a class="course-list-item" href="https://inf.run/M5E4D" target="_blank">
-        <span class="card-badge badge--purple" style="margin:0;">Challenge</span>
-        <span class="course-list-name">랜덤 뽑기 앱 만들기 챌린지 - 1기</span>
-        <span class="course-list-arrow">&rarr;</span>
-      </a>
-    </div>
-
-    <!-- Fastcampus -->
-    <h3 class="subsection-title" style="margin-top:3.5rem;">Fastcampus</h3>
-    <div class="card-grid" style="grid-template-columns:1fr;max-width:500px;">
-      <a class="course-card" href="https://fastcampus.co.kr/dev_online_ios" target="_blank">
-        <div class="course-thumb course-thumb--fastcampus">
-          <span class="course-platform-name">Fastcampus</span>
-        </div>
-        <div class="course-body">
-          <span class="card-badge badge--red">Platform Course</span>
-          <h3 class="course-title" data-i18n="teaching.fastcampus.title">패스트캠퍼스 iOS 개발 강의</h3>
-          <p class="course-desc" data-i18n="teaching.fastcampus.desc">대형 교육 플랫폼을 통한 체계적 iOS 개발 교육.</p>
-          <div class="course-hint" data-i18n="teaching.fastcampus.hint">→ 강의 보기</div>
-        </div>
-      </a>
-    </div>
-
-    <!-- YouTube -->
-    <h3 class="subsection-title" style="margin-top:3.5rem;">YouTube 개발자리</h3>
-    <div class="card-grid" style="grid-template-columns:1fr;">
-      <a class="course-card" href="https://www.youtube.com/@Leeo25" target="_blank" style="display:flex;overflow:hidden;">
-        <div class="course-thumb course-thumb--youtube" style="width:200px;height:auto;min-height:140px;flex-shrink:0;">
-          <span class="course-platform-name">YouTube</span>
-        </div>
-        <div class="course-body" style="flex:1;">
-          <span class="card-badge badge--red">Free Content</span>
-          <h3 class="course-title" data-i18n="teaching.youtube.title">개발자리 채널</h3>
-          <p class="course-desc" data-i18n="teaching.youtube.desc">iOS 개발 팁, 앱 개발 과정, 개발자 커리어 이야기를 무료로 공유합니다.</p>
-          <div class="course-hint" data-i18n="teaching.youtube.hint">→ 채널 구경하기</div>
-        </div>
-      </a>
-    </div>
-
-    <div class="playlist-grid">
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8vReemxqvvXMzErYNmlj-U0" target="_blank">
-        <span class="playlist-icon">🌱</span>
-        <span class="playlist-name">[Lv.0] 스위프트 유치원</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8usI0oHl9d8FJ-gtaqeBpgj" target="_blank">
-        <span class="playlist-icon">📱</span>
-        <span class="playlist-name">[Lv.1] App Dev Tutorial SwiftUI</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8u2_o9xQDGtixeIXWi-V91F" target="_blank">
-        <span class="playlist-icon">🧮</span>
-        <span class="playlist-name">[Lv.1] 클론코딩 - 계산기앱</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8vANKb4E3Czx0I-EpuakK5x" target="_blank">
-        <span class="playlist-icon">🔢</span>
-        <span class="playlist-name">[Lv.1] 클론코딩 - 키패드앱</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8sseacReEJzJLrPQRwzonU1" target="_blank">
-        <span class="playlist-icon">📐</span>
-        <span class="playlist-name">[Lv.2] SwiftUI Swift문법 기초</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8vYBuEUI7USbepsn8IZt_Y1" target="_blank">
-        <span class="playlist-icon">⚙️</span>
-        <span class="playlist-name">[Lv.2] 클론코딩 - 설정앱</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8tro-WXDI-DoS_ayy1C3SfK" target="_blank">
-        <span class="playlist-icon">💰</span>
-        <span class="playlist-name">[Lv.2] 클론코딩 - 팁앱</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8uXVW33Co8zEBSH0opTYMY9" target="_blank">
-        <span class="playlist-icon">🧩</span>
-        <span class="playlist-name">[Lv.2] 기능단위 도움말</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8uwMezrZ58Y-BOvhZVk5ZY4" target="_blank">
-        <span class="playlist-icon">🏗️</span>
-        <span class="playlist-name">[Lv.3] 따라해요 UIKit</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8s6rcdSidGhYCjfPam2W3Q-" target="_blank">
-        <span class="playlist-icon">🌤️</span>
-        <span class="playlist-name">[Lv.3] 클론코딩 - 날씨앱</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8tg6HUoXPuNrXfeUaVvY7Yr" target="_blank">
-        <span class="playlist-icon">🍰</span>
-        <span class="playlist-name">[Lv.3] 하나씩 꺼내먹는 SwiftUI</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8sI3mKXFvfTa8wYsfGtlEsz" target="_blank">
-        <span class="playlist-icon">📚</span>
-        <span class="playlist-name">SwiftUI를 공부하고 싶으신 분</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8uSECZQyOBlGWZYT5VjisRv" target="_blank">
-        <span class="playlist-icon">🌐</span>
-        <span class="playlist-name">Network 뽀개보기</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8uP9Aw18YqdRYHmrzyUmNEH" target="_blank">
-        <span class="playlist-icon">🎓</span>
-        <span class="playlist-name">Swift Coding Class</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8v2NiMOi6tkB9VAJz3UaiP6" target="_blank">
-        <span class="playlist-icon">📖</span>
-        <span class="playlist-name">HIG를 모조리 읽어보기</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8tI4_ptzFuNUr7QZs1eMT4N" target="_blank">
-        <span class="playlist-icon">🚀</span>
-        <span class="playlist-name">앱 시작하기</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8vUBDRbL0Zfwc29kdjNJvev" target="_blank">
-        <span class="playlist-icon">♻️</span>
-        <span class="playlist-name">지속 가능한 앱을 만드는 방법</span>
-        <span class="playlist-arrow">&rarr;</span>
-      </a>
-      <a class="playlist-card" href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8v4mAk0lur5t9o0vsTplI2c" target="_blank">
-        <span class="playlist-icon">📈</span>
-        <span class="playlist-name">성장부스팅</span>
-        <span class="playlist-arrow">&rarr;</span>
+      <a class="card" href="./writing.html" style="text-align:center;padding:2.5rem 1.5rem;">
+        <div style="font-size:2.5rem;margin-bottom:1rem;">✍️</div>
+        <span class="card-badge badge--gold">Blog · Books</span>
+        <h3 class="card-title" style="font-size:1.3rem;">Writing</h3>
+        <p class="card-desc">Substack 블로그, PDF 가이드북</p>
+        <div class="card-hint">쓴 것들 →</div>
       </a>
     </div>
   </div>
 </section>
 
-<!-- ===== TALKS ===== -->
-<section id="talks" class="section animate-on-scroll">
-  <div class="container">
-    <p class="section-label">Conference Talks</p>
-    <h2 class="section-title" data-i18n="talks.title">발표한 것들</h2>
-    <p class="section-desc" data-i18n="talks.desc">SyncSwift, adiOS, let us: Go!, 데이터야놀자 등 다양한 컨퍼런스에서 발표했습니다.</p>
-
-    <div class="talks-grid">
-      <a class="talk-card" href="https://www.youtube.com/watch?v=TDgDZTrJCoM" target="_blank">
-        <img class="talk-thumb" src="https://img.youtube.com/vi/TDgDZTrJCoM/mqdefault.jpg" alt="SyncSwift 2022" loading="lazy">
-        <div class="talk-body">
-          <h3 class="talk-title" data-i18n="talks.talk1">Widget 세상으로 가는 입구가 여깁니다</h3>
-          <span class="talk-meta">SyncSwift 2022</span>
-        </div>
-      </a>
-      <a class="talk-card" href="https://www.youtube.com/watch?v=IAA0rG6ieLE" target="_blank">
-        <img class="talk-thumb" src="https://img.youtube.com/vi/IAA0rG6ieLE/mqdefault.jpg" alt="데이터야놀자 2022" loading="lazy">
-        <div class="talk-body">
-          <h3 class="talk-title" data-i18n="talks.talk2">데이터를 저장하는데, DB는 너무 어렵지 않나요?</h3>
-          <span class="talk-meta">데이터야놀자 2022</span>
-        </div>
-      </a>
-      <a class="talk-card" href="https://www.youtube.com/watch?v=V6d_f9q2EUg" target="_blank">
-        <img class="talk-thumb" src="https://img.youtube.com/vi/V6d_f9q2EUg/mqdefault.jpg" alt="adiOS 2022" loading="lazy">
-        <div class="talk-body">
-          <h3 class="talk-title" data-i18n="talks.talk3">iOS 개발 이렇게 시작하는거 아니에요?</h3>
-          <span class="talk-meta">adiOS 2022</span>
-        </div>
-      </a>
-      <a class="talk-card" href="https://www.youtube.com/watch?v=loJeC6vZUlo" target="_blank">
-        <img class="talk-thumb" src="https://img.youtube.com/vi/loJeC6vZUlo/mqdefault.jpg" alt="let us: Go! 2022" loading="lazy">
-        <div class="talk-body">
-          <h3 class="talk-title" data-i18n="talks.talk4">let us: Go! 2022 여름</h3>
-          <span class="talk-meta">let us: Go! 2022</span>
-        </div>
-      </a>
-      <a class="talk-card" href="https://www.youtube.com/watch?v=5UVvRsKEsDI" target="_blank">
-        <img class="talk-thumb" src="https://img.youtube.com/vi/5UVvRsKEsDI/mqdefault.jpg" alt="adiOS 2021" loading="lazy">
-        <div class="talk-body">
-          <h3 class="talk-title" data-i18n="talks.talk5">코드를 짜면서 겪은 오해의 순간들</h3>
-          <span class="talk-meta">adiOS 2021</span>
-        </div>
-      </a>
-      <a class="talk-card" href="https://www.youtube.com/watch?v=diodVQ0yO_Y" target="_blank">
-        <img class="talk-thumb" src="https://img.youtube.com/vi/diodVQ0yO_Y/mqdefault.jpg" alt="402A 키노트" loading="lazy">
-        <div class="talk-body">
-          <h3 class="talk-title" data-i18n="talks.talk6">402A 키노트</h3>
-          <span class="talk-meta">402A</span>
-        </div>
-      </a>
-    </div>
-    <div class="section-more">
-      <a href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8uevoi-fHG89GYhYd_65X13" target="_blank" class="btn btn--outline" data-i18n="talks.viewAll">전체 발표 영상 보기 (15+) →</a>
-    </div>
-  </div>
-</section>
-
-<!-- ===== WRITING ===== -->
-<section id="writing" class="section animate-on-scroll">
-  <div class="container">
-    <p class="section-label">Blog</p>
-    <h2 class="section-title" data-i18n="writing.title">쓴 것들</h2>
-    <p class="section-desc" data-i18n="writing.desc">개발, 교육, 1인 비즈니스에 대한 생각을 글로 정리합니다.</p>
-
-    <div class="card-grid">
-      <a class="card" href="https://leeo25.substack.com/p/claude-code-101" target="_blank">
-        <span class="card-badge badge--gold">Blog</span>
-        <h3 class="card-title">Claude Code 101 — 한국어 입문 가이드를 만든 이유</h3>
-        <p class="card-desc">비개발자도 따라할 수 있는 12개 모듈, 16~22시간 분량의 체계적 한국어 가이드를 직접 만들게 된 이야기.</p>
-        <div class="card-hint">2026.02.23</div>
-      </a>
-
-      <a class="card" href="https://leeo25.substack.com/p/1" target="_blank">
-        <span class="card-badge badge--gold">Blog</span>
-        <h3 class="card-title">1인 개발자가 돈을 버는 진짜 이유 — 성공 사례 해부</h3>
-        <p class="card-desc">바이브코딩이요? 그건 도구일 뿐입니다. 수십 개의 성공 사례에서 발견한, 코딩 능력보다 근본적인 것.</p>
-        <div class="card-hint">2026.03.06</div>
-      </a>
-
-      <a class="card" href="https://leeo25.substack.com/p/higlab-apple" target="_blank">
-        <span class="card-badge badge--gold">Blog</span>
-        <h3 class="card-title">HIGLab — Apple 기술의 지도를 손에 넣다</h3>
-        <p class="card-desc">애플 핵심 기술 50개를 블로그, 튜토리얼, 샘플 코드로 정리한 오픈소스 프로젝트 HIGLab 소개.</p>
-        <div class="card-hint">2026.03.06</div>
-      </a>
-
-      <a class="card" href="https://leeo25.substack.com/p/48f" target="_blank">
-        <span class="card-badge badge--gold">Blog</span>
-        <h3 class="card-title">나는 누구에게, 무엇을, 어떻게 전달할 것인가?</h3>
-        <p class="card-desc">도구를 먼저 익히지 마세요. 답을 먼저 찾으세요. 성공한 1인 개발자들의 공통 구조를 분석합니다.</p>
-        <div class="card-hint">2026.03.06</div>
-      </a>
-
-      <a class="card" href="https://leeo25.substack.com/p/hig" target="_blank">
-        <span class="card-badge badge--gold">Blog</span>
-        <h3 class="card-title">더 좋은 앱을 만들고 싶어서, HIG를 시각화하기 시작했습니다</h3>
-        <p class="card-desc">기능은 되는데 UX가 어색한 문제. Apple HIG를 인터랙티브하게 학습하는 HIGLab Playground 제작기.</p>
-        <div class="card-hint">2026.03.06</div>
-      </a>
-
-      <a class="card" href="https://leeo25.substack.com/p/d0a" target="_blank">
-        <span class="card-badge badge--gold">Blog</span>
-        <h3 class="card-title">책도 봤고 강의도 들었는데 왜 개발 실력이 안 늘까</h3>
-        <p class="card-desc">기초, 기본, 기본기를 구분하지 못하면 아무리 공부해도 제자리입니다. 세 개념의 차이와 학습 전략.</p>
-        <div class="card-hint">2026.03.06</div>
-      </a>
-
-      <a class="card" href="https://leeo25.substack.com/p/084" target="_blank">
-        <span class="card-badge badge--gold">Blog</span>
-        <h3 class="card-title">공부에는 왕도가 없다, 하지만 '나만의 길'은 있다</h3>
-        <p class="card-desc">5가지 차원, 32가지 학습 유형으로 나만의 최적 공부법을 찾는 학습 DNA 진단 프로젝트 소개.</p>
-        <div class="card-hint">2026.02.20</div>
-      </a>
-    </div>
-    <div class="section-more" style="display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;">
-      <a href="https://leeo25.substack.com" target="_blank" class="btn btn--outline">블로그 전체 글 보기 &rarr;</a>
-      <a href="https://leeo25.substack.com/subscribe" target="_blank" class="btn btn--primary">구독하기 &rarr;</a>
-    </div>
-
-    <!-- Books -->
-    <h3 class="subsection-title" style="margin-top:3.5rem;">Books</h3>
-    <div class="card-grid">
-      <a class="card card--row" href="https://www.inflearn.com/clip/736/주니어-개발자가-해봐야-할-100가지-실수" target="_blank">
-        <div class="card-visual" style="background:linear-gradient(135deg,#a78bfa,#7c3aed);border:none;">
-          <span style="font-size:1.5rem;">📕</span>
-        </div>
-        <div class="card-info">
-          <span class="card-badge badge--purple">Book · 100 Items</span>
-          <h3 class="card-title">주니어 개발자가 해봐야 할 100가지 실수</h3>
-          <p class="card-desc">"실수를 하지 마세요"가 아닌 "이 실수를 꼭 해보세요". 10개 카테고리, 400개 회고 질문으로 성장하는 실전 가이드.</p>
-          <div class="card-hint">&rarr; 책 보기</div>
-        </div>
-      </a>
-
-      <a class="card card--row" href="https://www.inflearn.com/clip/732/stash-그만-하세요-ai-시대의-브랜치-관리법이-바뀌었습니다" target="_blank">
-        <div class="card-visual" style="background:linear-gradient(135deg,#a78bfa,#7c3aed);border:none;">
-          <span style="font-size:1.5rem;">📕</span>
-        </div>
-        <div class="card-info">
-          <span class="card-badge badge--purple">Book · ₩990</span>
-          <h3 class="card-title">stash 그만 하세요 — AI 시대의 브랜치 관리법</h3>
-          <p class="card-desc">Git Worktree + Claude Code --worktree로 솔로 개발자도 병렬 협업. 실전 시나리오 5가지, 셸 자동화 함수, 치트시트 포함.</p>
-          <div class="card-hint">&rarr; 책 보기</div>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
 
 <!-- ===== TECH STACK ===== -->
 <section class="section animate-on-scroll">

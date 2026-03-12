@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Talks — Leeo</title>
+<meta name="description" content="SyncSwift, adiOS, let us: Go!, 데이터야놀자 등 다양한 컨퍼런스에서 발표했습니다.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="container">
+    <a href="./" class="nav-logo">Leeo</a>
+    <div style="display:flex;align-items:center;gap:1.5rem;">
+      <button class="theme-toggle" id="themeToggle" aria-label="다크/라이트 모드 전환">☀️</button>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<section class="section">
+  <div class="container">
+    <a href="./" class="back-link">&larr; Home</a>
+  </div>
+</section>
+
+<!-- ===== TALKS ===== -->
+<section id="talks" class="section animate-on-scroll">
+  <div class="container">
+    <p class="section-label">Conference Talks</p>
+    <h2 class="section-title">발표한 것들</h2>
+    <p class="section-desc">SyncSwift, adiOS, let us: Go!, 데이터야놀자 등 다양한 컨퍼런스에서 발표했습니다.</p>
+
+    <div class="talks-grid">
+      <a class="talk-card" href="https://www.youtube.com/watch?v=TDgDZTrJCoM" target="_blank">
+        <img class="talk-thumb" src="https://img.youtube.com/vi/TDgDZTrJCoM/mqdefault.jpg" alt="SyncSwift 2022" loading="lazy">
+        <div class="talk-body">
+          <h3 class="talk-title">Widget 세상으로 가는 입구가 여깁니다</h3>
+          <span class="talk-meta">SyncSwift 2022</span>
+        </div>
+      </a>
+      <a class="talk-card" href="https://www.youtube.com/watch?v=IAA0rG6ieLE" target="_blank">
+        <img class="talk-thumb" src="https://img.youtube.com/vi/IAA0rG6ieLE/mqdefault.jpg" alt="데이터야놀자 2022" loading="lazy">
+        <div class="talk-body">
+          <h3 class="talk-title">데이터를 저장하는데, DB는 너무 어렵지 않나요?</h3>
+          <span class="talk-meta">데이터야놀자 2022</span>
+        </div>
+      </a>
+      <a class="talk-card" href="https://www.youtube.com/watch?v=V6d_f9q2EUg" target="_blank">
+        <img class="talk-thumb" src="https://img.youtube.com/vi/V6d_f9q2EUg/mqdefault.jpg" alt="adiOS 2022" loading="lazy">
+        <div class="talk-body">
+          <h3 class="talk-title">iOS 개발 이렇게 시작하는거 아니에요?</h3>
+          <span class="talk-meta">adiOS 2022</span>
+        </div>
+      </a>
+      <a class="talk-card" href="https://www.youtube.com/watch?v=loJeC6vZUlo" target="_blank">
+        <img class="talk-thumb" src="https://img.youtube.com/vi/loJeC6vZUlo/mqdefault.jpg" alt="let us: Go! 2022" loading="lazy">
+        <div class="talk-body">
+          <h3 class="talk-title">let us: Go! 2022 여름</h3>
+          <span class="talk-meta">let us: Go! 2022</span>
+        </div>
+      </a>
+      <a class="talk-card" href="https://www.youtube.com/watch?v=5UVvRsKEsDI" target="_blank">
+        <img class="talk-thumb" src="https://img.youtube.com/vi/5UVvRsKEsDI/mqdefault.jpg" alt="adiOS 2021" loading="lazy">
+        <div class="talk-body">
+          <h3 class="talk-title">코드를 짜면서 겪은 오해의 순간들</h3>
+          <span class="talk-meta">adiOS 2021</span>
+        </div>
+      </a>
+      <a class="talk-card" href="https://www.youtube.com/watch?v=diodVQ0yO_Y" target="_blank">
+        <img class="talk-thumb" src="https://img.youtube.com/vi/diodVQ0yO_Y/mqdefault.jpg" alt="402A 키노트" loading="lazy">
+        <div class="talk-body">
+          <h3 class="talk-title">402A 키노트</h3>
+          <span class="talk-meta">402A</span>
+        </div>
+      </a>
+    </div>
+    <div class="section-more">
+      <a href="https://www.youtube.com/playlist?list=PL1PI2d-NlJ8uevoi-fHG89GYhYd_65X13" target="_blank" class="btn btn--outline">전체 발표 영상 보기 (15+) &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p class="footer-copy">&copy; 2026 Leeo. Built with passion, shipped solo.</p>
+  </div>
+</footer>
+
+<script>
+  // ===== Scroll observer =====
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+
+  // ===== Theme toggle =====
+  const toggle = document.getElementById('themeToggle');
+  const isDark = localStorage.getItem('theme') === 'dark';
+  if (isDark) {
+    document.documentElement.classList.add('dark');
+    toggle.textContent = '🌙';
+  }
+  toggle.addEventListener('click', () => {
+    const dark = document.documentElement.classList.toggle('dark');
+    toggle.textContent = dark ? '🌙' : '☀️';
+    localStorage.setItem('theme', dark ? 'dark' : 'light');
+  });
+</script>
+
+</body>
+</html>
