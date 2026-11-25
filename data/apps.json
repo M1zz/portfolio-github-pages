@@ -95,6 +95,18 @@
       "icon": "💻",
       "desc": "이진수부터 고급 알고리즘까지 — 컴퓨터 공학 핵심 개념을 인터랙티브 시각화로 체험. 전공 배경 없이도 접근 가능한 14개 챕터.",
       "hint": "CS 시각화 바로가기"
+    },
+    {
+      "id": "tech-interview-app",
+      "name": "Tech Interview App",
+      "url": "https://m1zz.github.io/tech-interview-app",
+      "type": "row",
+      "badge": "Education · 100 Questions · 8 Domains",
+      "badgeColor": "green",
+      "gradient": "135deg,#34d399,#059669",
+      "icon": "🎯",
+      "desc": "암기가 아닌 이해로 기술 면접 준비. 알고리즘·자료구조·DB·네트워크·OS 등 8개 도메인 100문제를 5단계 검증 시스템으로 학습.",
+      "hint": "면접 앱 바로가기"
     }
   ],
 
