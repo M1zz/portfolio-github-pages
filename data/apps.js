@@ -282,6 +282,21 @@ const APPS_DATA = {
       "descEn": "Kanban board, Gantt chart timeline, and burndown chart in one screen. Auto-scans project sources, CloudKit sync, Claude Code integration for AI backlog generation.",
       "hint": "GitHub에서 보기",
       "hintEn": "View on GitHub"
+    },
+    {
+      "id": "review-manager",
+      "name": "Review Manager — App Store 리뷰·매출 대시보드",
+      "nameEn": "Review Manager — App Store Reviews & Revenue Dashboard",
+      "type": "featured",
+      "githubURL": "https://github.com/M1zz/ReviewManager",
+      "badge": "macOS Native · SwiftUI · App Store Connect",
+      "badgeColor": "gold",
+      "gradient": "135deg,#fbbf24,#f59e0b",
+      "featuredLabel": "Review\nManager",
+      "desc": "여러 앱을 운영하는 인디 개발자를 위한 App Store 리뷰·매출 관리 대시보드. 보유한 모든 앱을 위험·기회 두 축으로 점수화해 '지금 가장 신경 쓸 앱'을 짚어주고, 낮은 별점 리뷰에 앱에서 바로 응답. App Store Connect API 연동으로 별점·매출·다운로드 추세를 한눈에.",
+      "descEn": "An App Store review & revenue dashboard for indie developers running multiple apps. Scores every app on Risk and Opportunity axes to surface the one that needs attention now, and reply to low-rated reviews inline. App Store Connect API integration for ratings, revenue, and download trends at a glance.",
+      "hint": "GitHub에서 보기",
+      "hintEn": "View on GitHub"
     }
   ]
 };
