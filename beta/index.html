@@ -4,47 +4,47 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Leeo 베타 테스터 · Beta Testers</title>
-<meta name="description" content="Leeo 앱의 베타 테스터 운영 규칙 — 먼저 써 보고 같이 만드는 사람들. Beta tester program rules for Leeo's apps.">
-<meta property="og:title" content="Leeo 베타 테스터 · Beta Testers">
-<meta property="og:description" content="새 기능을 먼저 써 보고 같이 만들어 주세요. Try new features first and help shape the apps.">
+<meta name="description" content="Beta tester program rules for Leeo's apps — try new features first and help shape the apps. 한국어 · English · Español · Português · 日本語 · 简体中文 · 繁體中文 · Tiếng Việt · Русский">
+<meta property="og:title" content="Leeo Beta Testers · 베타 테스터">
+<meta property="og:description" content="Try new features first and help shape the apps. 새 기능을 먼저 써 보고 같이 만들어 주세요.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://m1zz.github.io/portfolio-github-pages/beta/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/portfolio-github-pages/beta/?lang=ko"><link rel="alternate" hreflang="en" href="https://m1zz.github.io/portfolio-github-pages/beta/?lang=en"><link rel="alternate" hreflang="es" href="https://m1zz.github.io/portfolio-github-pages/beta/?lang=es"><link rel="alternate" hreflang="pt" href="https://m1zz.github.io/portfolio-github-pages/beta/?lang=pt"><link rel="alternate" hreflang="ja" href="https://m1zz.github.io/portfolio-github-pages/beta/?lang=ja"><link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/portfolio-github-pages/beta/?lang=zh-Hans"><link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/portfolio-github-pages/beta/?lang=zh-Hant"><link rel="alternate" hreflang="vi" href="https://m1zz.github.io/portfolio-github-pages/beta/?lang=vi"><link rel="alternate" hreflang="ru" href="https://m1zz.github.io/portfolio-github-pages/beta/?lang=ru">
 <style>
   :root {
     --bg: #fafaf8; --card: #ffffff; --text: #1a1916; --dim: #6b6966;
     --border: #e5e3de; --gold: #b8892a; --gold-soft: #b8892a1a;
-    --green: #059669; --red: #dc2626; --blue: #2563eb;
+    --red: #dc2626; --blue: #2563eb;
   }
   @media (prefers-color-scheme: dark) {
     :root {
       --bg: #0a0a0c; --card: #131317; --text: #f0eee8; --dim: #a19e97;
       --border: #26262c; --gold: #d4a853; --gold-soft: #d4a8531f;
-      --green: #34d399; --red: #f87171; --blue: #4a9eff;
+      --red: #f87171; --blue: #4a9eff;
     }
   }
   * { box-sizing: border-box; }
   body {
     margin: 0; background: var(--bg); color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang SC", "PingFang TC", "Noto Sans KR", "Noto Sans JP", "Noto Sans SC", "Segoe UI", sans-serif;
     font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased;
   }
-  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
-  .lang { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 32px; }
-  .lang button {
-    font: inherit; font-size: 16px; padding: 6px 14px; border-radius: 999px; cursor: pointer;
-    border: 1px solid var(--border); background: var(--card); color: var(--dim);
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; }
+  .lang { display: flex; justify-content: flex-end; margin-bottom: 32px; }
+  .lang select {
+    font: inherit; font-size: 16px; padding: 6px 12px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--gold); color: var(--gold); background: var(--gold-soft);
   }
-  .lang button[aria-pressed="true"] { border-color: var(--gold); color: var(--gold); background: var(--gold-soft); }
   .eyebrow { color: var(--gold); font-weight: 600; letter-spacing: .02em; margin: 0 0 8px; }
   h1 { font-size: 36px; line-height: 1.25; margin: 0 0 16px; }
   h2 { font-size: 24px; margin: 48px 0 16px; }
   .lead { font-size: 19px; color: var(--dim); margin: 0; }
-  .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px; margin: 12px 0; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px; }
   .card h3 { margin: 0 0 6px; font-size: 19px; }
   .card p { margin: 0; color: var(--dim); }
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
   ol.steps { padding-left: 0; list-style: none; counter-reset: s; margin: 0; }
-  ol.steps li { counter-increment: s; position: relative; padding: 14px 0 14px 52px; border-bottom: 1px solid var(--border); }
+  ol.steps li { counter-increment: s; position: relative; padding: 14px 0 14px 52px; border-bottom: 1px solid var(--border); margin: 0; }
   ol.steps li:last-child { border-bottom: 0; }
   ol.steps li::before {
     content: counter(s); position: absolute; left: 0; top: 12px; width: 36px; height: 36px; border-radius: 50%;
@@ -53,164 +53,279 @@
   table { width: 100%; border-collapse: collapse; }
   th, td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
   th { color: var(--dim); font-weight: 600; }
-  td:first-child { font-weight: 600; white-space: nowrap; }
+  td:first-child { font-weight: 600; }
   .note { border-left: 3px solid var(--gold); padding: 4px 0 4px 16px; color: var(--dim); }
-  .warn { border-left-color: var(--red); }
   ul { padding-left: 22px; }
   li { margin: 6px 0; }
+  li.warn { color: var(--red); }
   footer { margin-top: 56px; color: var(--dim); font-size: 16px; }
-  a { color: var(--blue); }
-  [data-lang="en"] .ko, [data-lang="ko"] .en { display: none; }
 </style>
 </head>
-<body data-lang="ko">
+<body>
 <main>
-  <div class="lang" role="group" aria-label="Language">
-    <button type="button" data-set="ko" aria-pressed="true">한국어</button>
-    <button type="button" data-set="en" aria-pressed="false">English</button>
-  </div>
+  <div class="lang"><select aria-label="Language"><option value="ko">한국어</option><option value="en">English</option><option value="es">Español</option><option value="pt">Português</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="vi">Tiếng Việt</option><option value="ru">Русский</option></select></div>
 
-  <!-- ───────────── 한국어 ───────────── -->
-  <section class="ko" lang="ko">
+  <section lang="ko" data-title="Leeo 베타 테스터" hidden>
     <p class="eyebrow">Leeo 베타 테스터</p>
     <h1>먼저 써 보고, 같이 만드는 사람들</h1>
     <p class="lead">새 버전을 누구보다 먼저 써 보고, 2주에 한 번 짧게 알려 주세요. 그동안 테스트 버전의 모든 유료 기능은 무료입니다.</p>
-
     <h2>받는 것과 하는 일</h2>
     <div class="grid">
       <div class="card"><h3>하는 일</h3><p>2주마다 새 버전이 나오면 과제 1개를 해 보고, 스크린샷과 함께 짧게 알려 줍니다. 2주에 15분이면 충분해요.</p></div>
       <div class="card"><h3>받는 것</h3><p>테스트 버전에서 모든 유료 기능을 무료로 쓰고, 새 기능을 누구보다 먼저 봅니다.</p></div>
     </div>
-
     <h2>참여하는 법</h2>
-    <ol class="steps">
-      <li>앱의 <b>설정 → 베타 테스터 되기</b>를 누릅니다. 의견을 보내 주셨거나 앱을 자주 쓰시는 분께 보입니다.</li>
-      <li><b>TestFlight로 참여하기</b>를 누르면 Apple의 TestFlight 앱이 열립니다. 처음이면 TestFlight를 먼저 설치합니다.</li>
-      <li>테스트 버전을 설치합니다. 지금 쓰는 앱 자리에 그대로 들어가고, iCloud에 있는 데이터는 이어집니다.</li>
-      <li>자리가 다 찼으면 잠시 뒤에 다시 와 주세요. 쉬는 분이 생기면 자리가 열립니다.</li>
-    </ol>
-
+    <ol class="steps"><li>앱의 <b>설정 → 베타 테스터 되기</b>를 누릅니다. 의견을 보내 주셨거나 앱을 자주 쓰시는 분께 보입니다.</li><li><b>TestFlight로 참여하기</b>를 누르면 Apple의 TestFlight 앱이 열립니다. 처음이면 TestFlight를 먼저 설치합니다.</li><li>테스트 버전을 설치합니다. 지금 쓰는 앱 자리에 그대로 들어가고, iCloud에 있는 데이터는 이어집니다.</li><li>자리가 다 찼으면 잠시 뒤에 다시 와 주세요. 쉬는 분이 생기면 자리가 열립니다.</li></ol>
     <h2>2주 주기</h2>
-    <table>
-      <tr><th>언제</th><th>무엇을</th></tr>
-      <tr><td>1일</td><td>새 테스트 버전이 나옵니다. TestFlight 앱의 <b>“테스트할 내용”</b>에 이번 과제와, 지난번 여러분 의견으로 고친 것이 적혀 있어요.</td></tr>
-      <tr><td>1~10일</td><td>과제를 해 보고 스크린샷을 찍어 TestFlight 피드백으로 보냅니다. <b>“문제 없었어요” 한 줄도 좋은 보고</b>예요.</td></tr>
-      <tr><td>14일</td><td>App Store에 새 버전이 나갑니다. 여러분 의견으로 고친 것은 릴리즈 노트에도 적어요.</td></tr>
-    </table>
-
+    <table><tr><th>언제</th><th>무엇을</th></tr><tr><td>1일</td><td>새 테스트 버전이 나옵니다. TestFlight 앱의 <b>“테스트할 내용”</b>에 이번 과제와, 지난번 여러분 의견으로 고친 것이 적혀 있어요.</td></tr><tr><td>1~10일</td><td>과제를 해 보고 스크린샷을 찍어 TestFlight 피드백으로 보냅니다. <b>“문제 없었어요” 한 줄도 좋은 보고</b>예요.</td></tr><tr><td>14일</td><td>App Store에 새 버전이 나갑니다. 여러분 의견으로 고친 것은 릴리즈 노트에도 적어요.</td></tr></table>
     <h2>보고 잘하는 법</h2>
-    <ul>
-      <li><b>스크린샷을 찍으면</b> TestFlight가 바로 피드백 창을 띄워 줍니다. 앱이 멈췄을 때도 설명을 붙여 보낼 수 있어요.</li>
-      <li>무엇을 했는지 → 무엇을 기대했는지 → 실제로 어땠는지, 이 세 줄이면 충분합니다.</li>
-      <li>기기와 앱 버전은 TestFlight가 자동으로 붙여 줍니다.</li>
-    </ul>
-
+    <ul><li><b>스크린샷을 찍으면</b> TestFlight가 바로 피드백 창을 띄워 줍니다. 앱이 멈췄을 때도 설명을 붙여 보낼 수 있어요.</li><li>무엇을 했는지 → 무엇을 기대했는지 → 실제로 어땠는지, 이 세 줄이면 충분합니다.</li><li>기기와 앱 버전은 TestFlight가 자동으로 붙여 줍니다.</li></ul>
     <h2>단계</h2>
-    <table>
-      <tr><th>단계</th><th>조건</th><th>함께하는 것</th></tr>
-      <tr><td>테스터</td><td>주기마다 보고 1건</td><td>모든 유료 기능 · 새 버전 먼저</td></tr>
-      <tr><td>핵심 테스터</td><td>3주기 연속 보고</td><td>더 이른 테스트 버전 · 다음에 만들 것 투표 · 감사 목록에 이름(원하실 때만)</td></tr>
-      <tr><td>졸업</td><td>6주기 함께하기</td><td>App Store 버전 평생 이용권 · 졸업 뒤에도 계속 테스트할 수 있어요</td></tr>
-      <tr><td>앰배서더</td><td>졸업한 분 중 원하는 분</td><td>새 테스터 돕기 · 새 앱 기획에 의견 · 다른 앱 이용권. 할당량이나 의무는 없어요</td></tr>
-    </table>
+    <table><tr><th>단계</th><th>조건</th><th>함께하는 것</th></tr><tr><td>테스터</td><td>주기마다 보고 1건</td><td>모든 유료 기능 · 새 버전 먼저</td></tr><tr><td>핵심 테스터</td><td>3주기 연속 보고</td><td>더 이른 테스트 버전 · 다음에 만들 것 투표 · 감사 목록에 이름(원하실 때만)</td></tr><tr><td>졸업</td><td>6주기 함께하기</td><td>App Store 버전 평생 이용권 · 졸업 뒤에도 계속 테스트할 수 있어요</td></tr><tr><td>앰배서더</td><td>졸업한 분 중 원하는 분</td><td>새 테스터 돕기 · 새 앱 기획에 의견 · 다른 앱 이용권. 할당량이나 의무는 없어요</td></tr></table>
     <p class="note">핵심 테스터부터는 연락과 이용권 전달을 위해 이메일로 다시 초대해 드려요. 공개 링크로 들어오면 이메일이 개발자에게 보이지 않기 때문이에요.</p>
-
     <h2>쉬는 중</h2>
     <p>두 주기 연속 보고가 없으면 테스트 그룹에서 잠시 빠지고, 기다리던 분께 자리가 넘어갑니다. 벌칙이 아니에요. <b>언제든 같은 방법으로 다시 돌아올 수 있습니다.</b></p>
-
     <h2>약속</h2>
-    <ul>
-      <li><b>App Store 리뷰나 별점은 절대 부탁하지 않고, 보상에도 넣지 않습니다.</b> 테스터의 일은 테스트와 보고뿐이에요.</li>
-      <li>보내 주신 피드백은 앱을 고치는 데만 씁니다.</li>
-      <li>테스터 신청은 선택입니다. 신청하지 않아도 앱의 어떤 기능도 막히지 않아요.</li>
-    </ul>
-
+    <ul><li><b>App Store 리뷰나 별점은 절대 부탁하지 않고, 보상에도 넣지 않습니다.</b> 테스터의 일은 테스트와 보고뿐이에요.</li><li>보내 주신 피드백은 앱을 고치는 데만 씁니다.</li><li>테스터 신청은 선택입니다. 신청하지 않아도 앱의 어떤 기능도 막히지 않아요.</li></ul>
     <h2>알아 두세요</h2>
-    <ul>
-      <li class="warn">테스트 버전은 불안정할 수 있어요. 중요한 데이터는 미리 백업해 두세요.</li>
-      <li>테스트 버전의 유료 기능은 Apple의 시험 결제라 돈이 나가지 않고, App Store 버전으로 돌아가면 이어지지 않아요. 그래서 졸업하면 App Store 버전용 평생 이용권을 따로 드려요.</li>
-      <li>테스트 버전은 90일이 지나면 만료됩니다. 그 전에 새 버전이 나와요.</li>
-    </ul>
-
+    <ul><li class="warn">테스트 버전은 불안정할 수 있어요. 중요한 데이터는 미리 백업해 두세요.</li><li>테스트 버전의 유료 기능은 Apple의 시험 결제라 돈이 나가지 않고, App Store 버전으로 돌아가면 이어지지 않아요. 그래서 졸업하면 App Store 버전용 평생 이용권을 따로 드려요.</li><li>테스트 버전은 90일이 지나면 만료됩니다. 그 전에 새 버전이 나와요.</li></ul>
     <footer>문의: 앱의 설정 → 피드백 보내기 · Leeo</footer>
   </section>
-
-  <!-- ───────────── English ───────────── -->
-  <section class="en" lang="en">
+  <section lang="en" data-title="Leeo Beta Testers" hidden>
     <p class="eyebrow">Leeo Beta Testers</p>
     <h1>Try it first. Build it together.</h1>
     <p class="lead">Use new versions before anyone else and send a short note every two weeks. While you test, every paid feature in the test version is free.</p>
-
     <h2>What you do and what you get</h2>
     <div class="grid">
       <div class="card"><h3>What you do</h3><p>Every two weeks a new build arrives. Try one task and send a short note with a screenshot. About 15 minutes every two weeks is enough.</p></div>
       <div class="card"><h3>What you get</h3><p>Every paid feature is free in the test version, and you see new features before anyone else.</p></div>
     </div>
-
     <h2>How to join</h2>
-    <ol class="steps">
-      <li>In the app, open <b>Settings → Become a Beta Tester</b>. It appears for people who have sent feedback or use the app often.</li>
-      <li>Tap <b>Join on TestFlight</b> to open Apple’s TestFlight app. Install TestFlight first if you don’t have it.</li>
-      <li>Install the test version. It replaces the app you have, and your iCloud data carries over.</li>
-      <li>If all seats are taken, please check back later. Seats open up when testers take a break.</li>
-    </ol>
-
+    <ol class="steps"><li>In the app, open <b>Settings → Become a Beta Tester</b>. It appears for people who have sent feedback or use the app often.</li><li>Tap <b>Join on TestFlight</b> to open Apple’s TestFlight app. Install TestFlight first if you don’t have it.</li><li>Install the test version. It replaces the app you have, and your iCloud data carries over.</li><li>If all seats are taken, please check back later. Seats open up when testers take a break.</li></ol>
     <h2>The two-week cycle</h2>
-    <table>
-      <tr><th>When</th><th>What</th></tr>
-      <tr><td>Day 1</td><td>A new test build arrives. <b>“What to Test”</b> in the TestFlight app lists this cycle’s task and what we fixed thanks to your last reports.</td></tr>
-      <tr><td>Days 1–10</td><td>Try the task, take a screenshot, and send it as TestFlight feedback. <b>A one-line “No problems” is a great report too.</b></td></tr>
-      <tr><td>Day 14</td><td>The new version ships on the App Store. Fixes that came from you are mentioned in the release notes.</td></tr>
-    </table>
-
+    <table><tr><th>When</th><th>What</th></tr><tr><td>Day 1</td><td>A new test build arrives. <b>“What to Test”</b> in the TestFlight app lists this cycle’s task and what we fixed thanks to your last reports.</td></tr><tr><td>Days 1–10</td><td>Try the task, take a screenshot, and send it as TestFlight feedback. <b>A one-line “No problems” is a great report too.</b></td></tr><tr><td>Day 14</td><td>The new version ships on the App Store. Fixes that came from you are mentioned in the release notes.</td></tr></table>
     <h2>Reporting well</h2>
-    <ul>
-      <li><b>Take a screenshot</b> and TestFlight opens a feedback form right away. If the app crashes, you can add a note to the crash report too.</li>
-      <li>Three lines are plenty: what you did, what you expected, what actually happened.</li>
-      <li>TestFlight attaches your device and app version automatically.</li>
-    </ul>
-
+    <ul><li><b>Take a screenshot</b> and TestFlight opens a feedback form right away. If the app crashes, you can add a note to the crash report too.</li><li>Three lines are plenty: what you did, what you expected, what actually happened.</li><li>TestFlight attaches your device and app version automatically.</li></ul>
     <h2>Stages</h2>
-    <table>
-      <tr><th>Stage</th><th>How</th><th>What comes with it</th></tr>
-      <tr><td>Tester</td><td>One report per cycle</td><td>All paid features · new versions first</td></tr>
-      <tr><td>Core tester</td><td>Reports three cycles in a row</td><td>Even earlier builds · vote on what comes next · your name in the credits (only if you want)</td></tr>
-      <tr><td>Graduate</td><td>Six cycles together</td><td>A lifetime pass for the App Store version · keep testing if you like</td></tr>
-      <tr><td>Ambassador</td><td>Graduates who want to</td><td>Help new testers · weigh in on new app ideas · passes for other apps. No quotas, no obligations</td></tr>
-    </table>
+    <table><tr><th>Stage</th><th>How</th><th>What comes with it</th></tr><tr><td>Tester</td><td>One report per cycle</td><td>All paid features · new versions first</td></tr><tr><td>Core tester</td><td>Reports three cycles in a row</td><td>Even earlier builds · vote on what comes next · your name in the credits (only if you want)</td></tr><tr><td>Graduate</td><td>Six cycles together</td><td>A lifetime pass for the App Store version · keep testing if you like</td></tr><tr><td>Ambassador</td><td>Graduates who want to</td><td>Help new testers · weigh in on new app ideas · passes for other apps. No quotas, no obligations</td></tr></table>
     <p class="note">From core tester on, we re-invite you by email so we can reach you and send your pass. People who join by public link stay anonymous to the developer.</p>
-
     <h2>Resting</h2>
     <p>If you skip two cycles in a row, you step out of the test group for a while and your seat goes to someone waiting. It isn’t a penalty. <b>You can come back the same way anytime.</b></p>
-
     <h2>Our promises</h2>
-    <ul>
-      <li><b>We never ask for App Store reviews or ratings, and they are never part of any reward.</b> A tester’s only job is testing and reporting.</li>
-      <li>Your feedback is used only to improve the apps.</li>
-      <li>Joining is optional. Nothing in the app is locked if you don’t.</li>
-    </ul>
-
+    <ul><li><b>We never ask for App Store reviews or ratings, and they are never part of any reward.</b> A tester’s only job is testing and reporting.</li><li>Your feedback is used only to improve the apps.</li><li>Joining is optional. Nothing in the app is locked if you don’t.</li></ul>
     <h2>Good to know</h2>
-    <ul>
-      <li class="warn">Test versions can be unstable. Back up important data first.</li>
-      <li>Paid features in the test version use Apple’s test purchases, so you’re never charged, and they don’t carry over to the App Store version. That’s why graduates get a separate lifetime pass for the App Store version.</li>
-      <li>Test builds expire after 90 days. A new one always arrives before then.</li>
-    </ul>
-
+    <ul><li class="warn">Test versions can be unstable. Back up important data first.</li><li>Paid features in the test version use Apple’s test purchases, so you’re never charged, and they don’t carry over to the App Store version. That’s why graduates get a separate lifetime pass for the App Store version.</li><li>Test builds expire after 90 days. A new one always arrives before then.</li></ul>
     <footer>Questions: Settings → Send Feedback in the app · Leeo</footer>
+  </section>
+  <section lang="es" data-title="Beta testers de Leeo" hidden>
+    <p class="eyebrow">Beta testers de Leeo</p>
+    <h1>Pruébalo primero. Constrúyelo con nosotros.</h1>
+    <p class="lead">Usa las versiones nuevas antes que nadie y envía una nota breve cada dos semanas. Mientras pruebas, todas las funciones de pago de la versión de prueba son gratis.</p>
+    <h2>Qué haces y qué recibes</h2>
+    <div class="grid">
+      <div class="card"><h3>Qué haces</h3><p>Cada dos semanas llega una versión nueva. Prueba una tarea y envía una nota breve con una captura. Unos 15 minutos cada dos semanas bastan.</p></div>
+      <div class="card"><h3>Qué recibes</h3><p>Todas las funciones de pago son gratis en la versión de prueba y ves las novedades antes que nadie.</p></div>
+    </div>
+    <h2>Cómo unirte</h2>
+    <ol class="steps"><li>En la app, abre <b>Ajustes → Hazte beta tester</b>. Aparece para quienes han enviado comentarios o usan la app a menudo.</li><li>Toca <b>Unirse en TestFlight</b> para abrir la app TestFlight de Apple. Si no la tienes, instálala primero.</li><li>Instala la versión de prueba. Sustituye a la app que tienes y tus datos de iCloud se mantienen.</li><li>Si no quedan plazas, vuelve más tarde. Se liberan plazas cuando alguien se toma un descanso.</li></ol>
+    <h2>El ciclo de dos semanas</h2>
+    <table><tr><th>Cuándo</th><th>Qué</th></tr><tr><td>Día 1</td><td>Llega una versión de prueba nueva. En <b>«Qué probar»</b> de la app TestFlight verás la tarea de este ciclo y lo que corregimos gracias a tus últimos informes.</td></tr><tr><td>Días 1–10</td><td>Haz la tarea, toma una captura y envíala como comentario de TestFlight. <b>Un simple «Sin problemas» también es un gran informe.</b></td></tr><tr><td>Día 14</td><td>La nueva versión sale en el App Store. Lo que corregimos gracias a ti aparece en las notas de la versión.</td></tr></table>
+    <h2>Cómo informar bien</h2>
+    <ul><li><b>Haz una captura</b> y TestFlight abre al momento un formulario de comentarios. Si la app se cierra, también puedes añadir una nota al informe de fallo.</li><li>Tres líneas bastan: qué hiciste, qué esperabas y qué pasó en realidad.</li><li>TestFlight adjunta automáticamente tu dispositivo y la versión de la app.</li></ul>
+    <h2>Etapas</h2>
+    <table><tr><th>Etapa</th><th>Cómo</th><th>Qué incluye</th></tr><tr><td>Tester</td><td>Un informe por ciclo</td><td>Todas las funciones de pago · versiones nuevas primero</td></tr><tr><td>Tester principal</td><td>Informes tres ciclos seguidos</td><td>Versiones aún más tempranas · voto sobre lo próximo · tu nombre en los créditos (solo si quieres)</td></tr><tr><td>Graduado</td><td>Seis ciclos juntos</td><td>Un pase de por vida para la versión del App Store · puedes seguir probando si quieres</td></tr><tr><td>Embajador</td><td>Graduados que lo deseen</td><td>Ayudar a nuevos testers · opinar sobre ideas de apps nuevas · pases para otras apps. Sin cuotas ni obligaciones</td></tr></table>
+    <p class="note">A partir de tester principal te volvemos a invitar por correo para poder contactarte y enviarte tu pase. Quienes entran por enlace público son anónimos para el desarrollador.</p>
+    <h2>En descanso</h2>
+    <p>Si te saltas dos ciclos seguidos, sales del grupo de prueba por un tiempo y tu plaza pasa a alguien que espera. No es un castigo. <b>Puedes volver de la misma forma cuando quieras.</b></p>
+    <h2>Nuestras promesas</h2>
+    <ul><li><b>Nunca pedimos reseñas ni valoraciones en el App Store, y nunca forman parte de ninguna recompensa.</b> El único trabajo de un tester es probar e informar.</li><li>Tus comentarios solo se usan para mejorar las apps.</li><li>Unirte es opcional. Nada de la app se bloquea si no lo haces.</li></ul>
+    <h2>Conviene saber</h2>
+    <ul><li class="warn">Las versiones de prueba pueden ser inestables. Haz copia de tus datos importantes antes.</li><li>Las funciones de pago de la versión de prueba usan compras de prueba de Apple: nunca se te cobra, pero no pasan a la versión del App Store. Por eso los graduados reciben aparte un pase de por vida para la versión del App Store.</li><li>Las versiones de prueba caducan a los 90 días. Siempre llega una nueva antes.</li></ul>
+    <footer>Dudas: Ajustes → Enviar comentarios en la app · Leeo</footer>
+  </section>
+  <section lang="pt" data-title="Beta testers da Leeo" hidden>
+    <p class="eyebrow">Beta testers da Leeo</p>
+    <h1>Teste primeiro. Construa junto.</h1>
+    <p class="lead">Use as versões novas antes de todo mundo e envie uma nota curta a cada duas semanas. Enquanto você testa, todos os recursos pagos da versão de teste são gratuitos.</p>
+    <h2>O que você faz e o que você ganha</h2>
+    <div class="grid">
+      <div class="card"><h3>O que você faz</h3><p>A cada duas semanas chega uma versão nova. Faça uma tarefa e envie uma nota curta com uma captura de tela. Uns 15 minutos a cada duas semanas bastam.</p></div>
+      <div class="card"><h3>O que você ganha</h3><p>Todos os recursos pagos são gratuitos na versão de teste, e você vê os recursos novos antes de todo mundo.</p></div>
+    </div>
+    <h2>Como participar</h2>
+    <ol class="steps"><li>No app, abra <b>Ajustes → Seja um beta tester</b>. A opção aparece para quem já enviou feedback ou usa o app com frequência.</li><li>Toque em <b>Participar pelo TestFlight</b> para abrir o app TestFlight da Apple. Se ainda não tiver, instale o TestFlight primeiro.</li><li>Instale a versão de teste. Ela substitui o app que você tem, e seus dados do iCloud continuam.</li><li>Se as vagas acabaram, volte mais tarde. Vagas se abrem quando alguém faz uma pausa.</li></ol>
+    <h2>O ciclo de duas semanas</h2>
+    <table><tr><th>Quando</th><th>O quê</th></tr><tr><td>Dia 1</td><td>Chega uma versão de teste nova. Em <b>“O que testar”</b> no app TestFlight estão a tarefa deste ciclo e o que corrigimos graças aos seus últimos relatos.</td></tr><tr><td>Dias 1–10</td><td>Faça a tarefa, tire uma captura de tela e envie como feedback do TestFlight. <b>Um simples “Sem problemas” também é um ótimo relato.</b></td></tr><tr><td>Dia 14</td><td>A nova versão sai na App Store. O que corrigimos graças a você aparece nas notas da versão.</td></tr></table>
+    <h2>Como relatar bem</h2>
+    <ul><li><b>Tire uma captura de tela</b> e o TestFlight abre na hora um formulário de feedback. Se o app travar, você também pode adicionar uma nota ao relatório de falha.</li><li>Três linhas bastam: o que você fez, o que esperava e o que realmente aconteceu.</li><li>O TestFlight anexa automaticamente seu aparelho e a versão do app.</li></ul>
+    <h2>Etapas</h2>
+    <table><tr><th>Etapa</th><th>Como</th><th>O que vem junto</th></tr><tr><td>Tester</td><td>Um relato por ciclo</td><td>Todos os recursos pagos · versões novas primeiro</td></tr><tr><td>Tester principal</td><td>Relatos em três ciclos seguidos</td><td>Versões ainda mais cedo · voto no que vem a seguir · seu nome nos créditos (só se quiser)</td></tr><tr><td>Formado</td><td>Seis ciclos juntos</td><td>Acesso vitalício à versão da App Store · continue testando se quiser</td></tr><tr><td>Embaixador</td><td>Formados que quiserem</td><td>Ajudar novos testers · opinar em ideias de apps novos · acessos a outros apps. Sem metas nem obrigações</td></tr></table>
+    <p class="note">A partir de tester principal, convidamos você de novo por e-mail para podermos entrar em contato e enviar seu acesso. Quem entra pelo link público fica anônimo para o desenvolvedor.</p>
+    <h2>Em pausa</h2>
+    <p>Se pular dois ciclos seguidos, você sai do grupo de teste por um tempo e sua vaga vai para quem está esperando. Não é punição. <b>Você pode voltar do mesmo jeito quando quiser.</b></p>
+    <h2>Nossas promessas</h2>
+    <ul><li><b>Nunca pedimos avaliações ou notas na App Store, e elas nunca fazem parte de nenhuma recompensa.</b> O único trabalho de um tester é testar e relatar.</li><li>Seu feedback é usado só para melhorar os apps.</li><li>Participar é opcional. Nada no app fica bloqueado se você não participar.</li></ul>
+    <h2>Bom saber</h2>
+    <ul><li class="warn">Versões de teste podem ser instáveis. Faça backup dos dados importantes antes.</li><li>Os recursos pagos da versão de teste usam compras de teste da Apple: você nunca é cobrado, mas eles não passam para a versão da App Store. Por isso os formados recebem à parte um acesso vitalício à versão da App Store.</li><li>Versões de teste expiram após 90 dias. Uma nova sempre chega antes disso.</li></ul>
+    <footer>Dúvidas: Ajustes → Enviar feedback no app · Leeo</footer>
+  </section>
+  <section lang="ja" data-title="Leeo ベータテスター" hidden>
+    <p class="eyebrow">Leeo ベータテスター</p>
+    <h1>いち早く使って、一緒につくる。</h1>
+    <p class="lead">新しいバージョンを誰よりも早く使い、2週間に1回、短く教えてください。テスト中は、テスト版の有料機能がすべて無料です。</p>
+    <h2>やることと、もらえるもの</h2>
+    <div class="grid">
+      <div class="card"><h3>やること</h3><p>2週間ごとに新しいバージョンが届きます。課題を1つ試して、スクリーンショットと一緒に短く伝えてください。2週間に15分ほどで十分です。</p></div>
+      <div class="card"><h3>もらえるもの</h3><p>テスト版では有料機能をすべて無料で使え、新機能を誰よりも早く見られます。</p></div>
+    </div>
+    <h2>参加のしかた</h2>
+    <ol class="steps"><li>アプリの<b>設定 → ベータテスターになる</b>を開きます。フィードバックを送ったことがある方や、よく使ってくださる方に表示されます。</li><li><b>TestFlight で参加する</b>をタップすると Apple の TestFlight アプリが開きます。初めての方は先に TestFlight をインストールしてください。</li><li>テスト版をインストールします。今のアプリと入れ替わり、iCloud のデータはそのまま引き継がれます。</li><li>枠がいっぱいのときは、少し時間をおいてお越しください。お休みの方が出ると枠が空きます。</li></ol>
+    <h2>2週間のサイクル</h2>
+    <table><tr><th>いつ</th><th>なにを</th></tr><tr><td>1日目</td><td>新しいテスト版が届きます。TestFlight アプリの<b>「テスト内容」</b>に、今回の課題と、前回のみなさんの報告で直したことが書いてあります。</td></tr><tr><td>1〜10日目</td><td>課題を試してスクリーンショットを撮り、TestFlight のフィードバックで送ります。<b>「問題なし」の一言も立派な報告です。</b></td></tr><tr><td>14日目</td><td>App Store に新しいバージョンが出ます。みなさんの報告で直したことはリリースノートにも書きます。</td></tr></table>
+    <h2>上手な報告のしかた</h2>
+    <ul><li><b>スクリーンショットを撮る</b>と、TestFlight がすぐにフィードバック画面を開きます。アプリが落ちたときも説明を添えて送れます。</li><li>何をしたか → 何を期待したか → 実際どうだったか、この3行で十分です。</li><li>端末とアプリのバージョンは TestFlight が自動で添えてくれます。</li></ul>
+    <h2>ステージ</h2>
+    <table><tr><th>ステージ</th><th>条件</th><th>一緒にあるもの</th></tr><tr><td>テスター</td><td>サイクルごとに報告1件</td><td>すべての有料機能・新バージョンを先に</td></tr><tr><td>コアテスター</td><td>3サイクル続けて報告</td><td>さらに早いテスト版・次に作るものへの投票・クレジットにお名前(ご希望の方のみ)</td></tr><tr><td>卒業</td><td>6サイクル一緒に</td><td>App Store 版の永久利用権・卒業後もテストを続けられます</td></tr><tr><td>アンバサダー</td><td>卒業した方のうち希望者</td><td>新しいテスターのサポート・新アプリの企画へのご意見・ほかのアプリの利用権。ノルマや義務はありません</td></tr></table>
+    <p class="note">コアテスターからは、ご連絡と利用権のお届けのためにメールで改めて招待します。公開リンクから参加した方のメールは開発者に見えないためです。</p>
+    <h2>お休み</h2>
+    <p>2サイクル続けて報告がないと、しばらくテストグループから外れ、待っている方に枠をお譲りします。罰ではありません。<b>いつでも同じ方法で戻ってこられます。</b></p>
+    <h2>お約束</h2>
+    <ul><li><b>App Store のレビューや評価は決してお願いせず、どんな特典の条件にもしません。</b>テスターのお仕事はテストと報告だけです。</li><li>いただいたフィードバックはアプリの改善にだけ使います。</li><li>参加は任意です。参加しなくても、アプリの機能が制限されることはありません。</li></ul>
+    <h2>知っておいてほしいこと</h2>
+    <ul><li class="warn">テスト版は不安定なことがあります。大切なデータは先にバックアップしてください。</li><li>テスト版の有料機能は Apple のテスト購入なので料金はかかりませんが、App Store 版には引き継がれません。そのため卒業した方には App Store 版の永久利用権を別にお贈りします。</li><li>テスト版は90日で期限が切れます。その前に必ず新しいバージョンが届きます。</li></ul>
+    <footer>お問い合わせ:アプリの設定 → フィードバックを送る · Leeo</footer>
+  </section>
+  <section lang="zh-Hans" data-title="Leeo Beta 测试员" hidden>
+    <p class="eyebrow">Leeo Beta 测试员</p>
+    <h1>抢先体验，一起打造。</h1>
+    <p class="lead">比任何人都先用上新版本，每两周简短告诉我们一次。测试期间，测试版的所有付费功能都免费。</p>
+    <h2>你要做的和你会得到的</h2>
+    <div class="grid">
+      <div class="card"><h3>你要做的</h3><p>每两周会有新版本。完成一个任务，附上截图简短告诉我们。每两周大约 15 分钟就够了。</p></div>
+      <div class="card"><h3>你会得到</h3><p>测试版中所有付费功能都免费，并且比任何人都先看到新功能。</p></div>
+    </div>
+    <h2>如何加入</h2>
+    <ol class="steps"><li>在 App 中打开<b>设置 → 成为 Beta 测试员</b>。发送过反馈或经常使用 App 的人会看到这个入口。</li><li>点按<b>通过 TestFlight 加入</b>，会打开 Apple 的 TestFlight App。如果还没有，请先安装 TestFlight。</li><li>安装测试版。它会替换你现在的 App，iCloud 中的数据会保留。</li><li>如果名额已满，请稍后再来。有人休息时就会空出名额。</li></ol>
+    <h2>两周一个周期</h2>
+    <table><tr><th>时间</th><th>内容</th></tr><tr><td>第 1 天</td><td>新的测试版推出。TestFlight App 的<b>“测试内容”</b>里写着本期任务，以及根据你们上次反馈修好的问题。</td></tr><tr><td>第 1–10 天</td><td>完成任务、截图，并通过 TestFlight 反馈发送。<b>一句“没有问题”也是很好的反馈。</b></td></tr><tr><td>第 14 天</td><td>新版本在 App Store 上线。根据你们的反馈修好的内容也会写进更新说明。</td></tr></table>
+    <h2>怎样反馈更好</h2>
+    <ul><li><b>截屏后</b>，TestFlight 会立即弹出反馈窗口。App 崩溃时也可以附上说明一起发送。</li><li>三句话就够了：做了什么 → 期望什么 → 实际怎样。</li><li>TestFlight 会自动附上设备和 App 版本。</li></ul>
+    <h2>阶段</h2>
+    <table><tr><th>阶段</th><th>条件</th><th>一起得到的</th></tr><tr><td>测试员</td><td>每个周期反馈 1 次</td><td>所有付费功能 · 抢先用新版本</td></tr><tr><td>核心测试员</td><td>连续 3 个周期反馈</td><td>更早的测试版 · 为下一步投票 · 致谢名单署名（仅限本人愿意）</td></tr><tr><td>毕业</td><td>一起坚持 6 个周期</td><td>App Store 版终身使用权 · 毕业后也可以继续测试</td></tr><tr><td>大使</td><td>毕业者中自愿的人</td><td>帮助新测试员 · 为新 App 构思提意见 · 其他 App 的使用权。没有指标，也没有义务</td></tr></table>
+    <p class="note">从核心测试员开始，我们会通过邮件重新邀请你，以便联系你并送出使用权。通过公开链接加入的人，开发者看不到其邮箱。</p>
+    <h2>休息中</h2>
+    <p>连续两个周期没有反馈，会暂时离开测试组，名额让给正在等待的人。这不是惩罚。<b>随时可以用同样的方式回来。</b></p>
+    <h2>我们的承诺</h2>
+    <ul><li><b>我们绝不会请你在 App Store 写评论或打分，也绝不把它作为任何奖励的条件。</b>测试员的工作只有测试和反馈。</li><li>你的反馈只用于改进 App。</li><li>加入完全自愿。不加入也不会限制 App 的任何功能。</li></ul>
+    <h2>请留意</h2>
+    <ul><li class="warn">测试版可能不稳定，请先备份重要数据。</li><li>测试版中的付费功能使用 Apple 的测试购买，不会扣费，但不会转到 App Store 版。所以毕业时我们会另外送你 App Store 版的终身使用权。</li><li>测试版 90 天后过期，在那之前一定会有新版本。</li></ul>
+    <footer>问题：App 中的设置 → 发送反馈 · Leeo</footer>
+  </section>
+  <section lang="zh-Hant" data-title="Leeo Beta 測試員" hidden>
+    <p class="eyebrow">Leeo Beta 測試員</p>
+    <h1>搶先體驗，一起打造。</h1>
+    <p class="lead">比任何人都先用到新版本，每兩週簡短告訴我們一次。測試期間，測試版的所有付費功能都免費。</p>
+    <h2>你要做的和你會得到的</h2>
+    <div class="grid">
+      <div class="card"><h3>你要做的</h3><p>每兩週會有新版本。完成一個任務，附上截圖簡短告訴我們。每兩週大約 15 分鐘就夠了。</p></div>
+      <div class="card"><h3>你會得到</h3><p>測試版中所有付費功能都免費，而且比任何人都先看到新功能。</p></div>
+    </div>
+    <h2>如何加入</h2>
+    <ol class="steps"><li>在 App 中打開<b>設定 → 成為 Beta 測試員</b>。傳送過回饋或經常使用 App 的人會看到這個入口。</li><li>點一下<b>透過 TestFlight 加入</b>，會打開 Apple 的 TestFlight App。如果還沒有，請先安裝 TestFlight。</li><li>安裝測試版。它會取代你現在的 App，iCloud 中的資料會保留。</li><li>如果名額已滿，請稍後再來。有人休息時就會空出名額。</li></ol>
+    <h2>兩週一個週期</h2>
+    <table><tr><th>時間</th><th>內容</th></tr><tr><td>第 1 天</td><td>新的測試版推出。TestFlight App 的<b>「測試內容」</b>裡寫著本期任務，以及根據你們上次回報修好的問題。</td></tr><tr><td>第 1–10 天</td><td>完成任務、截圖，並透過 TestFlight 回饋傳送。<b>一句「沒有問題」也是很好的回報。</b></td></tr><tr><td>第 14 天</td><td>新版本在 App Store 上架。根據你們的回報修好的內容也會寫進更新說明。</td></tr></table>
+    <h2>怎樣回報更好</h2>
+    <ul><li><b>截圖後</b>，TestFlight 會立即跳出回饋視窗。App 當掉時也可以附上說明一起傳送。</li><li>三句話就夠了：做了什麼 → 預期什麼 → 實際怎樣。</li><li>TestFlight 會自動附上裝置和 App 版本。</li></ul>
+    <h2>階段</h2>
+    <table><tr><th>階段</th><th>條件</th><th>一起得到的</th></tr><tr><td>測試員</td><td>每個週期回報 1 次</td><td>所有付費功能 · 搶先用新版本</td></tr><tr><td>核心測試員</td><td>連續 3 個週期回報</td><td>更早的測試版 · 為下一步投票 · 致謝名單署名（僅限本人願意）</td></tr><tr><td>畢業</td><td>一起堅持 6 個週期</td><td>App Store 版終身使用權 · 畢業後也可以繼續測試</td></tr><tr><td>大使</td><td>畢業者中自願的人</td><td>幫助新測試員 · 為新 App 構想提供意見 · 其他 App 的使用權。沒有指標，也沒有義務</td></tr></table>
+    <p class="note">從核心測試員開始，我們會透過電子郵件重新邀請你，以便聯絡你並送出使用權。透過公開連結加入的人，開發者看不到其電子郵件。</p>
+    <h2>休息中</h2>
+    <p>連續兩個週期沒有回報，會暫時離開測試群組，名額讓給正在等待的人。這不是懲罰。<b>隨時可以用同樣的方式回來。</b></p>
+    <h2>我們的承諾</h2>
+    <ul><li><b>我們絕不會請你在 App Store 寫評論或評分，也絕不把它當作任何獎勵的條件。</b>測試員的工作只有測試和回報。</li><li>你的回饋只用於改進 App。</li><li>加入完全自願。不加入也不會限制 App 的任何功能。</li></ul>
+    <h2>請留意</h2>
+    <ul><li class="warn">測試版可能不穩定，請先備份重要資料。</li><li>測試版中的付費功能使用 Apple 的測試購買，不會扣款，但不會轉到 App Store 版。所以畢業時我們會另外送你 App Store 版的終身使用權。</li><li>測試版 90 天後過期，在那之前一定會有新版本。</li></ul>
+    <footer>問題：App 中的設定 → 傳送回饋 · Leeo</footer>
+  </section>
+  <section lang="vi" data-title="Người thử nghiệm beta của Leeo" hidden>
+    <p class="eyebrow">Người thử nghiệm beta của Leeo</p>
+    <h1>Dùng trước. Cùng nhau xây dựng.</h1>
+    <p class="lead">Dùng phiên bản mới trước mọi người và gửi một ghi chú ngắn mỗi hai tuần. Trong thời gian thử nghiệm, mọi tính năng trả phí trong bản thử nghiệm đều miễn phí.</p>
+    <h2>Việc bạn làm và những gì bạn nhận</h2>
+    <div class="grid">
+      <div class="card"><h3>Việc bạn làm</h3><p>Mỗi hai tuần có một bản mới. Thử một nhiệm vụ và gửi ghi chú ngắn kèm ảnh chụp màn hình. Khoảng 15 phút mỗi hai tuần là đủ.</p></div>
+      <div class="card"><h3>Bạn nhận được</h3><p>Mọi tính năng trả phí đều miễn phí trong bản thử nghiệm, và bạn được xem tính năng mới trước mọi người.</p></div>
+    </div>
+    <h2>Cách tham gia</h2>
+    <ol class="steps"><li>Trong ứng dụng, mở <b>Cài đặt → Trở thành người thử nghiệm beta</b>. Mục này hiện với người đã gửi phản hồi hoặc dùng ứng dụng thường xuyên.</li><li>Chạm <b>Tham gia qua TestFlight</b> để mở ứng dụng TestFlight của Apple. Nếu chưa có, hãy cài TestFlight trước.</li><li>Cài bản thử nghiệm. Bản này thay cho ứng dụng hiện tại và dữ liệu iCloud vẫn được giữ.</li><li>Nếu hết chỗ, hãy quay lại sau. Chỗ trống sẽ mở khi có người tạm nghỉ.</li></ol>
+    <h2>Chu kỳ hai tuần</h2>
+    <table><tr><th>Khi nào</th><th>Làm gì</th></tr><tr><td>Ngày 1</td><td>Bản thử nghiệm mới ra mắt. Trong <b>“Nội dung cần thử”</b> của ứng dụng TestFlight có nhiệm vụ của chu kỳ này và những gì đã sửa nhờ báo cáo lần trước của bạn.</td></tr><tr><td>Ngày 1–10</td><td>Làm nhiệm vụ, chụp màn hình và gửi qua phản hồi TestFlight. <b>Một dòng “Không có vấn đề” cũng là báo cáo tốt.</b></td></tr><tr><td>Ngày 14</td><td>Phiên bản mới lên App Store. Những gì sửa nhờ bạn sẽ được ghi trong ghi chú phát hành.</td></tr></table>
+    <h2>Báo cáo sao cho tốt</h2>
+    <ul><li><b>Chụp màn hình</b> là TestFlight mở ngay biểu mẫu phản hồi. Khi ứng dụng bị treo, bạn cũng có thể thêm ghi chú vào báo cáo lỗi.</li><li>Ba dòng là đủ: bạn đã làm gì → bạn mong đợi gì → thực tế ra sao.</li><li>TestFlight tự động đính kèm thiết bị và phiên bản ứng dụng.</li></ul>
+    <h2>Các giai đoạn</h2>
+    <table><tr><th>Giai đoạn</th><th>Điều kiện</th><th>Đi kèm</th></tr><tr><td>Người thử nghiệm</td><td>Một báo cáo mỗi chu kỳ</td><td>Mọi tính năng trả phí · dùng bản mới trước</td></tr><tr><td>Người thử nghiệm nòng cốt</td><td>Báo cáo ba chu kỳ liên tiếp</td><td>Bản thử nghiệm sớm hơn nữa · bình chọn điều sẽ làm tiếp · tên trong danh sách cảm ơn (chỉ khi bạn muốn)</td></tr><tr><td>Tốt nghiệp</td><td>Cùng nhau sáu chu kỳ</td><td>Quyền dùng trọn đời bản App Store · vẫn có thể tiếp tục thử nghiệm</td></tr><tr><td>Đại sứ</td><td>Người đã tốt nghiệp và muốn tham gia</td><td>Giúp người thử nghiệm mới · góp ý cho ý tưởng ứng dụng mới · quyền dùng các ứng dụng khác. Không chỉ tiêu, không nghĩa vụ</td></tr></table>
+    <p class="note">Từ giai đoạn nòng cốt, chúng tôi sẽ mời lại bạn qua email để có thể liên lạc và gửi quyền dùng. Người tham gia qua liên kết công khai sẽ ẩn danh với nhà phát triển.</p>
+    <h2>Tạm nghỉ</h2>
+    <p>Nếu bỏ lỡ hai chu kỳ liên tiếp, bạn sẽ tạm rời nhóm thử nghiệm và chỗ của bạn được nhường cho người đang chờ. Đây không phải hình phạt. <b>Bạn có thể quay lại bằng cách cũ bất cứ lúc nào.</b></p>
+    <h2>Cam kết của chúng tôi</h2>
+    <ul><li><b>Chúng tôi không bao giờ xin đánh giá hay xếp hạng trên App Store, và chúng không bao giờ là điều kiện của bất kỳ phần thưởng nào.</b> Việc duy nhất của người thử nghiệm là thử và báo cáo.</li><li>Phản hồi của bạn chỉ dùng để cải thiện ứng dụng.</li><li>Tham gia là tự nguyện. Không tham gia thì cũng không có tính năng nào bị khóa.</li></ul>
+    <h2>Nên biết</h2>
+    <ul><li class="warn">Bản thử nghiệm có thể không ổn định. Hãy sao lưu dữ liệu quan trọng trước.</li><li>Tính năng trả phí trong bản thử nghiệm dùng giao dịch thử của Apple nên bạn không bị trừ tiền, nhưng sẽ không chuyển sang bản App Store. Vì vậy người tốt nghiệp sẽ nhận riêng quyền dùng trọn đời bản App Store.</li><li>Bản thử nghiệm hết hạn sau 90 ngày. Luôn có bản mới trước thời điểm đó.</li></ul>
+    <footer>Thắc mắc: Cài đặt → Gửi phản hồi trong ứng dụng · Leeo</footer>
+  </section>
+  <section lang="ru" data-title="Бета-тестеры Leeo" hidden>
+    <p class="eyebrow">Бета-тестеры Leeo</p>
+    <h1>Пробуйте первыми. Создавайте вместе.</h1>
+    <p class="lead">Пользуйтесь новыми версиями раньше всех и раз в две недели присылайте короткий отзыв. Пока вы тестируете, все платные функции тестовой версии бесплатны.</p>
+    <h2>Что вы делаете и что получаете</h2>
+    <div class="grid">
+      <div class="card"><h3>Что вы делаете</h3><p>Каждые две недели выходит новая сборка. Выполните одно задание и пришлите короткий отзыв со снимком экрана. Около 15 минут раз в две недели — этого достаточно.</p></div>
+      <div class="card"><h3>Что вы получаете</h3><p>Все платные функции в тестовой версии бесплатны, и вы видите новые функции раньше всех.</p></div>
+    </div>
+    <h2>Как присоединиться</h2>
+    <ol class="steps"><li>В приложении откройте <b>Настройки → Стать бета-тестером</b>. Пункт виден тем, кто уже присылал отзывы или часто пользуется приложением.</li><li>Нажмите <b>Присоединиться в TestFlight</b> — откроется приложение TestFlight от Apple. Если его нет, сначала установите TestFlight.</li><li>Установите тестовую версию. Она заменит текущее приложение, а данные в iCloud сохранятся.</li><li>Если мест нет, загляните позже. Места освобождаются, когда кто-то берёт перерыв.</li></ol>
+    <h2>Двухнедельный цикл</h2>
+    <table><tr><th>Когда</th><th>Что</th></tr><tr><td>День 1</td><td>Выходит новая тестовая сборка. В разделе <b>«Что тестировать»</b> приложения TestFlight — задание этого цикла и то, что мы исправили по вашим прошлым отзывам.</td></tr><tr><td>Дни 1–10</td><td>Выполните задание, сделайте снимок экрана и отправьте его как отзыв в TestFlight. <b>Даже одна строчка «Проблем нет» — хороший отчёт.</b></td></tr><tr><td>День 14</td><td>Новая версия выходит в App Store. Исправления по вашим отзывам упоминаются в описании обновления.</td></tr></table>
+    <h2>Как сообщать о проблемах</h2>
+    <ul><li><b>Сделайте снимок экрана</b> — TestFlight сразу откроет форму отзыва. Если приложение упало, к отчёту о сбое тоже можно добавить комментарий.</li><li>Достаточно трёх строк: что вы сделали, чего ожидали и что произошло на самом деле.</li><li>Устройство и версию приложения TestFlight прикрепляет сам.</li></ul>
+    <h2>Этапы</h2>
+    <table><tr><th>Этап</th><th>Условие</th><th>Что даёт</th></tr><tr><td>Тестер</td><td>Один отчёт за цикл</td><td>Все платные функции · новые версии первыми</td></tr><tr><td>Основной тестер</td><td>Отчёты три цикла подряд</td><td>Ещё более ранние сборки · голосование о следующих планах · имя в благодарностях (только по желанию)</td></tr><tr><td>Выпускник</td><td>Шесть циклов вместе</td><td>Пожизненный доступ к версии из App Store · можно продолжать тестировать</td></tr><tr><td>Амбассадор</td><td>Выпускники по желанию</td><td>Помощь новым тестерам · мнение об идеях новых приложений · доступ к другим приложениям. Без норм и обязательств</td></tr></table>
+    <p class="note">Начиная с основного тестера, мы повторно приглашаем вас по электронной почте, чтобы связаться и отправить доступ. Те, кто пришёл по публичной ссылке, анонимны для разработчика.</p>
+    <h2>Перерыв</h2>
+    <p>Если пропустить два цикла подряд, вы на время выходите из тестовой группы, а ваше место переходит к тому, кто ждёт. Это не наказание. <b>Вернуться можно тем же способом в любой момент.</b></p>
+    <h2>Наши обещания</h2>
+    <ul><li><b>Мы никогда не просим отзывов или оценок в App Store, и они никогда не входят в условия наград.</b> Задача тестера — только тестировать и сообщать.</li><li>Ваши отзывы используются только для улучшения приложений.</li><li>Участие добровольное. Если не участвовать, ничего в приложении не блокируется.</li></ul>
+    <h2>Полезно знать</h2>
+    <ul><li class="warn">Тестовые версии могут быть нестабильны. Сначала сделайте резервную копию важных данных.</li><li>Платные функции в тестовой версии работают через тестовые покупки Apple: деньги не списываются, но и в версию из App Store они не переносятся. Поэтому выпускники отдельно получают пожизненный доступ к версии из App Store.</li><li>Срок действия тестовой сборки — 90 дней. Новая всегда выходит раньше.</li></ul>
+    <footer>Вопросы: Настройки → Отправить отзыв в приложении · Leeo</footer>
   </section>
 </main>
 <script>
   (function () {
-    var buttons = document.querySelectorAll('.lang button');
-    function set(lang) {
-      document.body.dataset.lang = lang;
-      document.documentElement.lang = lang;
-      buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.set === lang)); });
+    var select = document.querySelector('.lang select');
+    var codes = Array.prototype.map.call(select.options, function (o) { return o.value; });
+    function pick(tag) {
+      tag = (tag || '').toLowerCase();
+      if (tag.indexOf('zh') === 0) return /hant|tw|hk|mo/.test(tag) ? 'zh-Hant' : 'zh-Hans';
+      var base = tag.split('-')[0];
+      return codes.indexOf(base) >= 0 ? base : null;
     }
-    buttons.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.set); }); });
+    function set(lang) {
+      document.querySelectorAll('main > section').forEach(function (s) { s.hidden = s.lang !== lang; });
+      var shown = document.querySelector('main > section[lang="' + lang + '"]');
+      document.documentElement.lang = lang;
+      document.title = shown.dataset.title + ' · Beta Testers';
+      select.value = lang;
+    }
+    select.addEventListener('change', function () {
+      set(select.value);
+      var url = new URL(location.href); url.searchParams.set('lang', select.value); history.replaceState(null, '', url);
+    });
     var asked = new URLSearchParams(location.search).get('lang');
-    set(asked === 'en' || asked === 'ko' ? asked : ((navigator.language || 'en').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en'));
+    var langs = navigator.languages || [navigator.language];
+    var auto = null;
+    for (var i = 0; i < langs.length && !auto; i++) auto = pick(langs[i]);
+    set(codes.indexOf(asked) >= 0 ? asked : (pick(asked) || auto || 'en'));
   })();
 </script>
 </body>
