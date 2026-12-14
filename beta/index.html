@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leeo 베타 테스터 · Beta Testers</title>
+<meta name="description" content="Leeo 앱의 베타 테스터 운영 규칙 — 먼저 써 보고 같이 만드는 사람들. Beta tester program rules for Leeo's apps.">
+<meta property="og:title" content="Leeo 베타 테스터 · Beta Testers">
+<meta property="og:description" content="새 기능을 먼저 써 보고 같이 만들어 주세요. Try new features first and help shape the apps.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://m1zz.github.io/portfolio-github-pages/beta/">
+<style>
+  :root {
+    --bg: #fafaf8; --card: #ffffff; --text: #1a1916; --dim: #6b6966;
+    --border: #e5e3de; --gold: #b8892a; --gold-soft: #b8892a1a;
+    --green: #059669; --red: #dc2626; --blue: #2563eb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0a0a0c; --card: #131317; --text: #f0eee8; --dim: #a19e97;
+      --border: #26262c; --gold: #d4a853; --gold-soft: #d4a8531f;
+      --green: #34d399; --red: #f87171; --blue: #4a9eff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;
+    font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  .lang { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 32px; }
+  .lang button {
+    font: inherit; font-size: 16px; padding: 6px 14px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--border); background: var(--card); color: var(--dim);
+  }
+  .lang button[aria-pressed="true"] { border-color: var(--gold); color: var(--gold); background: var(--gold-soft); }
+  .eyebrow { color: var(--gold); font-weight: 600; letter-spacing: .02em; margin: 0 0 8px; }
+  h1 { font-size: 36px; line-height: 1.25; margin: 0 0 16px; }
+  h2 { font-size: 24px; margin: 48px 0 16px; }
+  .lead { font-size: 19px; color: var(--dim); margin: 0; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px; margin: 12px 0; }
+  .card h3 { margin: 0 0 6px; font-size: 19px; }
+  .card p { margin: 0; color: var(--dim); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  ol.steps { padding-left: 0; list-style: none; counter-reset: s; margin: 0; }
+  ol.steps li { counter-increment: s; position: relative; padding: 14px 0 14px 52px; border-bottom: 1px solid var(--border); }
+  ol.steps li:last-child { border-bottom: 0; }
+  ol.steps li::before {
+    content: counter(s); position: absolute; left: 0; top: 12px; width: 36px; height: 36px; border-radius: 50%;
+    display: grid; place-items: center; background: var(--gold-soft); color: var(--gold); font-weight: 700;
+  }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--dim); font-weight: 600; }
+  td:first-child { font-weight: 600; white-space: nowrap; }
+  .note { border-left: 3px solid var(--gold); padding: 4px 0 4px 16px; color: var(--dim); }
+  .warn { border-left-color: var(--red); }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  footer { margin-top: 56px; color: var(--dim); font-size: 16px; }
+  a { color: var(--blue); }
+  [data-lang="en"] .ko, [data-lang="ko"] .en { display: none; }
+</style>
+</head>
+<body data-lang="ko">
+<main>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-set="ko" aria-pressed="true">한국어</button>
+    <button type="button" data-set="en" aria-pressed="false">English</button>
+  </div>
+
+  <!-- ───────────── 한국어 ───────────── -->
+  <section class="ko" lang="ko">
+    <p class="eyebrow">Leeo 베타 테스터</p>
+    <h1>먼저 써 보고, 같이 만드는 사람들</h1>
+    <p class="lead">새 버전을 누구보다 먼저 써 보고, 2주에 한 번 짧게 알려 주세요. 그동안 테스트 버전의 모든 유료 기능은 무료입니다.</p>
+
+    <h2>받는 것과 하는 일</h2>
+    <div class="grid">
+      <div class="card"><h3>하는 일</h3><p>2주마다 새 버전이 나오면 과제 1개를 해 보고, 스크린샷과 함께 짧게 알려 줍니다. 2주에 15분이면 충분해요.</p></div>
+      <div class="card"><h3>받는 것</h3><p>테스트 버전에서 모든 유료 기능을 무료로 쓰고, 새 기능을 누구보다 먼저 봅니다.</p></div>
+    </div>
+
+    <h2>참여하는 법</h2>
+    <ol class="steps">
+      <li>앱의 <b>설정 → 베타 테스터 되기</b>를 누릅니다. 의견을 보내 주셨거나 앱을 자주 쓰시는 분께 보입니다.</li>
+      <li><b>TestFlight로 참여하기</b>를 누르면 Apple의 TestFlight 앱이 열립니다. 처음이면 TestFlight를 먼저 설치합니다.</li>
+      <li>테스트 버전을 설치합니다. 지금 쓰는 앱 자리에 그대로 들어가고, iCloud에 있는 데이터는 이어집니다.</li>
+      <li>자리가 다 찼으면 잠시 뒤에 다시 와 주세요. 쉬는 분이 생기면 자리가 열립니다.</li>
+    </ol>
+
+    <h2>2주 주기</h2>
+    <table>
+      <tr><th>언제</th><th>무엇을</th></tr>
+      <tr><td>1일</td><td>새 테스트 버전이 나옵니다. TestFlight 앱의 <b>“테스트할 내용”</b>에 이번 과제와, 지난번 여러분 의견으로 고친 것이 적혀 있어요.</td></tr>
+      <tr><td>1~10일</td><td>과제를 해 보고 스크린샷을 찍어 TestFlight 피드백으로 보냅니다. <b>“문제 없었어요” 한 줄도 좋은 보고</b>예요.</td></tr>
+      <tr><td>14일</td><td>App Store에 새 버전이 나갑니다. 여러분 의견으로 고친 것은 릴리즈 노트에도 적어요.</td></tr>
+    </table>
+
+    <h2>보고 잘하는 법</h2>
+    <ul>
+      <li><b>스크린샷을 찍으면</b> TestFlight가 바로 피드백 창을 띄워 줍니다. 앱이 멈췄을 때도 설명을 붙여 보낼 수 있어요.</li>
+      <li>무엇을 했는지 → 무엇을 기대했는지 → 실제로 어땠는지, 이 세 줄이면 충분합니다.</li>
+      <li>기기와 앱 버전은 TestFlight가 자동으로 붙여 줍니다.</li>
+    </ul>
+
+    <h2>단계</h2>
+    <table>
+      <tr><th>단계</th><th>조건</th><th>함께하는 것</th></tr>
+      <tr><td>테스터</td><td>주기마다 보고 1건</td><td>모든 유료 기능 · 새 버전 먼저</td></tr>
+      <tr><td>핵심 테스터</td><td>3주기 연속 보고</td><td>더 이른 테스트 버전 · 다음에 만들 것 투표 · 감사 목록에 이름(원하실 때만)</td></tr>
+      <tr><td>졸업</td><td>6주기 함께하기</td><td>App Store 버전 평생 이용권 · 졸업 뒤에도 계속 테스트할 수 있어요</td></tr>
+      <tr><td>앰배서더</td><td>졸업한 분 중 원하는 분</td><td>새 테스터 돕기 · 새 앱 기획에 의견 · 다른 앱 이용권. 할당량이나 의무는 없어요</td></tr>
+    </table>
+    <p class="note">핵심 테스터부터는 연락과 이용권 전달을 위해 이메일로 다시 초대해 드려요. 공개 링크로 들어오면 이메일이 개발자에게 보이지 않기 때문이에요.</p>
+
+    <h2>쉬는 중</h2>
+    <p>두 주기 연속 보고가 없으면 테스트 그룹에서 잠시 빠지고, 기다리던 분께 자리가 넘어갑니다. 벌칙이 아니에요. <b>언제든 같은 방법으로 다시 돌아올 수 있습니다.</b></p>
+
+    <h2>약속</h2>
+    <ul>
+      <li><b>App Store 리뷰나 별점은 절대 부탁하지 않고, 보상에도 넣지 않습니다.</b> 테스터의 일은 테스트와 보고뿐이에요.</li>
+      <li>보내 주신 피드백은 앱을 고치는 데만 씁니다.</li>
+      <li>테스터 신청은 선택입니다. 신청하지 않아도 앱의 어떤 기능도 막히지 않아요.</li>
+    </ul>
+
+    <h2>알아 두세요</h2>
+    <ul>
+      <li class="warn">테스트 버전은 불안정할 수 있어요. 중요한 데이터는 미리 백업해 두세요.</li>
+      <li>테스트 버전의 유료 기능은 Apple의 시험 결제라 돈이 나가지 않고, App Store 버전으로 돌아가면 이어지지 않아요. 그래서 졸업하면 App Store 버전용 평생 이용권을 따로 드려요.</li>
+      <li>테스트 버전은 90일이 지나면 만료됩니다. 그 전에 새 버전이 나와요.</li>
+    </ul>
+
+    <footer>문의: 앱의 설정 → 피드백 보내기 · Leeo</footer>
+  </section>
+
+  <!-- ───────────── English ───────────── -->
+  <section class="en" lang="en">
+    <p class="eyebrow">Leeo Beta Testers</p>
+    <h1>Try it first. Build it together.</h1>
+    <p class="lead">Use new versions before anyone else and send a short note every two weeks. While you test, every paid feature in the test version is free.</p>
+
+    <h2>What you do and what you get</h2>
+    <div class="grid">
+      <div class="card"><h3>What you do</h3><p>Every two weeks a new build arrives. Try one task and send a short note with a screenshot. About 15 minutes every two weeks is enough.</p></div>
+      <div class="card"><h3>What you get</h3><p>Every paid feature is free in the test version, and you see new features before anyone else.</p></div>
+    </div>
+
+    <h2>How to join</h2>
+    <ol class="steps">
+      <li>In the app, open <b>Settings → Become a Beta Tester</b>. It appears for people who have sent feedback or use the app often.</li>
+      <li>Tap <b>Join on TestFlight</b> to open Apple’s TestFlight app. Install TestFlight first if you don’t have it.</li>
+      <li>Install the test version. It replaces the app you have, and your iCloud data carries over.</li>
+      <li>If all seats are taken, please check back later. Seats open up when testers take a break.</li>
+    </ol>
+
+    <h2>The two-week cycle</h2>
+    <table>
+      <tr><th>When</th><th>What</th></tr>
+      <tr><td>Day 1</td><td>A new test build arrives. <b>“What to Test”</b> in the TestFlight app lists this cycle’s task and what we fixed thanks to your last reports.</td></tr>
+      <tr><td>Days 1–10</td><td>Try the task, take a screenshot, and send it as TestFlight feedback. <b>A one-line “No problems” is a great report too.</b></td></tr>
+      <tr><td>Day 14</td><td>The new version ships on the App Store. Fixes that came from you are mentioned in the release notes.</td></tr>
+    </table>
+
+    <h2>Reporting well</h2>
+    <ul>
+      <li><b>Take a screenshot</b> and TestFlight opens a feedback form right away. If the app crashes, you can add a note to the crash report too.</li>
+      <li>Three lines are plenty: what you did, what you expected, what actually happened.</li>
+      <li>TestFlight attaches your device and app version automatically.</li>
+    </ul>
+
+    <h2>Stages</h2>
+    <table>
+      <tr><th>Stage</th><th>How</th><th>What comes with it</th></tr>
+      <tr><td>Tester</td><td>One report per cycle</td><td>All paid features · new versions first</td></tr>
+      <tr><td>Core tester</td><td>Reports three cycles in a row</td><td>Even earlier builds · vote on what comes next · your name in the credits (only if you want)</td></tr>
+      <tr><td>Graduate</td><td>Six cycles together</td><td>A lifetime pass for the App Store version · keep testing if you like</td></tr>
+      <tr><td>Ambassador</td><td>Graduates who want to</td><td>Help new testers · weigh in on new app ideas · passes for other apps. No quotas, no obligations</td></tr>
+    </table>
+    <p class="note">From core tester on, we re-invite you by email so we can reach you and send your pass. People who join by public link stay anonymous to the developer.</p>
+
+    <h2>Resting</h2>
+    <p>If you skip two cycles in a row, you step out of the test group for a while and your seat goes to someone waiting. It isn’t a penalty. <b>You can come back the same way anytime.</b></p>
+
+    <h2>Our promises</h2>
+    <ul>
+      <li><b>We never ask for App Store reviews or ratings, and they are never part of any reward.</b> A tester’s only job is testing and reporting.</li>
+      <li>Your feedback is used only to improve the apps.</li>
+      <li>Joining is optional. Nothing in the app is locked if you don’t.</li>
+    </ul>
+
+    <h2>Good to know</h2>
+    <ul>
+      <li class="warn">Test versions can be unstable. Back up important data first.</li>
+      <li>Paid features in the test version use Apple’s test purchases, so you’re never charged, and they don’t carry over to the App Store version. That’s why graduates get a separate lifetime pass for the App Store version.</li>
+      <li>Test builds expire after 90 days. A new one always arrives before then.</li>
+    </ul>
+
+    <footer>Questions: Settings → Send Feedback in the app · Leeo</footer>
+  </section>
+</main>
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.lang button');
+    function set(lang) {
+      document.body.dataset.lang = lang;
+      document.documentElement.lang = lang;
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.set === lang)); });
+    }
+    buttons.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.set); }); });
+    var asked = new URLSearchParams(location.search).get('lang');
+    set(asked === 'en' || asked === 'ko' ? asked : ((navigator.language || 'en').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en'));
+  })();
+</script>
+</body>
+</html>
